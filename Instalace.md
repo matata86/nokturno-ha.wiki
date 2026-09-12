@@ -11,7 +11,7 @@
 
 **Nastavení → Zařízení a služby → Přidat integraci → Nokturno.**
 
-První obrazovka nastavení obsahuje přihlašovací údaje ke zdrojům (viz [Nastavení](Nastaveni) — sekce Účty) — vyplň, co máš, klidně i nic (integrace funguje i s jedním zdrojem, i bez žádného pro katalog/hledání, viz [wiki Kodi doplňku](https://github.com/matata86/plugin.video.nokturno/wiki/Zdroje-a-nastaveni)).
+Zobrazí se jeden formulář se všemi zdroji i předvolbami najednou (stejný, jaký později najdeš i v Nastavení integrace — viz [Nastavení](Nastaveni)) — vyplň, co máš, klidně i nic (integrace funguje i s jedním zdrojem, i bez žádného pro katalog/hledání, viz [wiki Kodi doplňku](https://github.com/matata86/plugin.video.nokturno/wiki/Zdroje-a-nastaveni)).
 
 Po dokončení integrace zaregistruje kartu `custom:nokturno-card` do Lovelace resources automaticky — není potřeba ji přidávat ručně (pokud dashboard běží v UI módu, ne v YAML).
 
