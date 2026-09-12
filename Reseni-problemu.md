@@ -1,0 +1,34 @@
+# Řešení problémů
+
+Většina principů je shodná s Kodi doplňkem — podrobnosti jsou v jeho [wiki, sekce Řešení problémů](https://github.com/matata86/plugin.video.nokturno/wiki/Reseni-problemu) (chybějící jazyk zvuku u streamu, nabídnutý jiný titul, žánry anglicky apod. — vše platí beze změny i tady, protože integrace sdílí stejné knihovny zdrojů). Tahle stránka se soustředí na věci specifické pro Home Assistant.
+
+## "Pokračovat ve sledování" je prázdné, i když mám rozkoukaný film
+
+Karta cachuje poslední známý stav a zobrazuje ho i chvíli po vypnutí/nedostupnosti obou Kodi. Pokud je prázdné i tak, zkontroluj, že integrace Kodi v HA vůbec vidí zařízení (`media_player.kodi_…` musí existovat a být dostupné aspoň jednou, aby se stav měl z čeho cachovat).
+
+## Karta nereaguje na kliknutí / vypadá zaseklá
+
+Zkus **Vymazat cache** integrace (Nastavení → Zařízení a služby → Nokturno → tři tečky, nebo služba `nokturno.clear_cache`) — cache se navíc automaticky maže při každé aktualizaci verze, takže tohle by mělo být potřeba jen výjimečně.
+
+## Notifikace nechodí
+
+- Ověř, že je v [Nastavení](Nastaveni#stahování-vpn-a-oznámení) vyplněná platná `notify.` služba — prázdné pole neznamená "nic", ale "poslat jako notifikaci přímo v Home Assistantu" (persistent notification), ne do mobilu.
+- Sledování nových dílů běží jednou za 6 hodin, kontrola watchlistu jednou denně — notifikace tedy nepřijde okamžitě po vydání dílu/filmu, ale až při nejbližší kontrole.
+- Ruční spuštění kontroly: služba `nokturno.check_series` (nové díly) nebo `nokturno.trakt_watchlist` (k zhlédnutí).
+
+## Odkaz do mobilu nefunguje mimo domácí síť
+
+Zkontroluj **Adresu mimo domácí síť (Tailscale/VPN)** v [Nastavení](Nastaveni#stahování-vpn-a-oznámení) — bez ní HA neví, na jaké adrese je stažený soubor dosažitelný zvenku, a odkaz povede na lokální adresu, která mimo síť neodpoví.
+
+## Přehrání v Kodi nic nedělá
+
+- Ověř, že vybraná entita v **Výchozí přehrávač (Kodi)** odpovídá zařízení, na kterém běží [Kodi doplněk Nokturno](https://github.com/matata86/plugin.video.nokturno) — integrace hraje přes `plugin://plugin.video.nokturno/…`, takže doplněk tam musí být nainstalovaný.
+- Zkontroluj, že Kodi entita v HA je dostupná (ne "unavailable") — typicky vyžaduje zapnuté ovládání přes web server/JSON-RPC v Kodi nastavení sítě.
+
+## Synchronizace s Kodi nefunguje
+
+`sync_key` musí být **stejný** na obou stranách — v HA integraci (Nastavení) i v Kodi doplňku (Nastavení → Synchronizace, kde se navíc zadává i adresa HA). Zkontroluj v Kodi, že je synchronizace zapnutá přepínačem, ne jen vyplněná.
+
+## Nic z tohohle nepomohlo
+
+Nahlas to na [Issues](https://github.com/matata86/nokturno-ha/issues) — napiš verzi integrace (HACS → Nokturno), co je zapnuté za zdroje a přesně co se stalo.

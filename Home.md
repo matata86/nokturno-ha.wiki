@@ -1,1 +1,29 @@
-Welcome to the nokturno-ha wiki!
+# Nokturno pro Home Assistant — wiki
+
+Integrace + karta **Nokturno** do Home Assistantu: jedno hledání ve WebShare, Sosáči, Luně a na HellSpy, přehrání v Kodi, stahování s titulky, odkazy do mobilu, sledované seriály a seznam k zhlédnutí i pro filmy, které teprve vyjdou.
+
+![Karta Nokturno](images/karta-hlavni.png)
+
+## Stránky
+
+- **[Instalace](Instalace)** — HACS, přidání integrace a karty na dashboard
+- **[Nastavení](Nastaveni)** — všechna pole konfigurace integrace vysvětlená (účty, přehrávání, stahování, torrenty, oznámení)
+- **[Používání](Pouzivani)** — hledání, výsledky, seznam streamů, watchlist, sledované seriály, stahování
+- **[Řešení problémů](Reseni-problemu)** — časté dotazy
+
+## V kostce
+
+Integrace sdílí zdroje i logiku s [Kodi doplňkem Nokturno](https://github.com/matata86/plugin.video.nokturno) — obě aplikace se chovají shodně a mají společnou [wiki tam s podrobným popisem jednotlivých zdrojů](https://github.com/matata86/plugin.video.nokturno/wiki/Zdroje-a-nastaveni) (WebShare, Sosáč, **Luna**, HellSpy, vlastní databáze/TMDB) — vyplatí se ji přečíst, popisuje principy platné i tady.
+
+Co je tu navíc oproti Kodi doplňku samotnému:
+
+- **Karta na dashboardu** s vizuálním ovládáním (hledání, výběr streamu, přehrání v Kodi, stažení, poslání do mobilu) — bez nutnosti sahat po dálkovém ovladači.
+- **Stahování do Home Assistantu** (ne jen do Kodi) a **odkazy do mobilu** přes Nabu Casa/VPN.
+- **Sledované seriály a "K zhlédnutí"** fungují jako automatizace na pozadí — kontrola nových dílů (každých 6 hodin) a kontrola dostupnosti (jednou denně, i pro Trakt.tv watchlist), s notifikací, když se něco objeví nebo přibude další zdroj.
+- **Synchronizace s Kodi** — zhlédnuto, rozkoukaná pozice a "Můj seznam" se sdílí obousměrně s Kodi doplňkem přes vlastní klíč.
+
+## Odkazy
+
+- Repozitář: <https://github.com/matata86/nokturno-ha>
+- Kodi doplněk (stejné zdroje, přehrávání přímo v Kodi): <https://github.com/matata86/plugin.video.nokturno>
+- Addony pro Home Assistant (Luna, Sosáč proxy): <https://github.com/matata86/ha-addons>
