@@ -27,11 +27,11 @@ Pokud dotaz najde jak filmy, tak seriály, nabídnou se přepínačem obě kateg
 - Ikona záložky vpravo nahoře přidá/odebere titul ze seznamu **K zhlédnutí**.
 - **Hledat torrenty** — tlačítko pro dohledání přes Prowlarr, jen na vyžádání (viz [Nastavení](Nastaveni#torrenty-prowlarr-qbittorrent)).
 - Ikona zeměkoule u streamu = hraje i mimo domácí síť.
-- Barevný štítek u každého streamu (HellSpy, WebShare, Sosáč, Luna) říká zdroj; u streamu jsou tlačítka **přehrát v Kodi**, **poslat do mobilu**, **stáhnout**, **zkopírovat odkaz**.
+- Barevný štítek u každého streamu (HellSpy, WebShare, Sosáč, Luna, Sledujteto) říká zdroj; u streamu jsou tlačítka **přehrát v Kodi**, **poslat do mobilu**, **stáhnout**, **zkopírovat odkaz**.
 
 ### Když automatické hledání nestačí
 
-Dole v seznamu streamů (ať už je prázdný, nebo něco najde) je tlačítko **Zkusit fulltext na WebShare a HellSpy**:
+Dole v seznamu streamů (ať už je prázdný, nebo něco najde) je tlačítko **Zkusit fulltext na WebShare, HellSpy a Sledujteto**:
 
 ![Tlačítko Zkusit fulltext](images/karta-streamy-fulltext.png)
 

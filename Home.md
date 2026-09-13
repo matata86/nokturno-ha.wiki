@@ -1,6 +1,6 @@
 # Nokturno pro Home Assistant — wiki
 
-Integrace + karta **Nokturno** do Home Assistantu: jedno hledání ve WebShare, Sosáči, Luně a na HellSpy, přehrání v Kodi, stahování s titulky, odkazy do mobilu, sledované seriály a seznam k zhlédnutí i pro filmy, které teprve vyjdou.
+Integrace + karta **Nokturno** do Home Assistantu: jedno hledání ve WebShare, Sosáči, Luně, na HellSpy a Sledujteto, přehrání v Kodi, stahování s titulky, odkazy do mobilu, sledované seriály a seznam k zhlédnutí i pro filmy, které teprve vyjdou.
 
 ![Karta Nokturno](images/karta-hlavni.png)
 
@@ -13,7 +13,7 @@ Integrace + karta **Nokturno** do Home Assistantu: jedno hledání ve WebShare, 
 
 ## V kostce
 
-Integrace sdílí zdroje i logiku s [Kodi doplňkem Nokturno](https://github.com/matata86/plugin.video.nokturno) — obě aplikace se chovají shodně a mají společnou [wiki tam s podrobným popisem jednotlivých zdrojů](https://github.com/matata86/plugin.video.nokturno/wiki/Zdroje-a-nastaveni) (WebShare, Sosáč, **Luna**, HellSpy, vlastní databáze/TMDB) — vyplatí se ji přečíst, popisuje principy platné i tady.
+Integrace sdílí zdroje i logiku s [Kodi doplňkem Nokturno](https://github.com/matata86/plugin.video.nokturno) — obě aplikace se chovají shodně a mají společnou [wiki tam s podrobným popisem jednotlivých zdrojů](https://github.com/matata86/plugin.video.nokturno/wiki/Zdroje-a-nastaveni) (WebShare, Sosáč, **Luna**, HellSpy, Sledujteto, vlastní databáze/TMDB) — vyplatí se ji přečíst, popisuje principy platné i tady.
 
 Co je tu navíc oproti Kodi doplňku samotnému:
 
