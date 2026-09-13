@@ -19,6 +19,18 @@ Podrobný popis, **co jednotlivé zdroje (WebShare, Sosáč, Luna, HellSpy, Sled
 
 Bez jediného vyplněného zdroje výše katalog a hledání titulů pořád fungují — jen anglicky přes Cinemetu (poslední článek řetězce databáze filmů). Skutečné přehrání ale vždy potřebuje aspoň jeden zdroj streamů.
 
+## Vlastní úložiště
+
+Až tři složky s vlastními soubory na WebDAV (NAS, Nextcloud, server) — od verze **3.1.1**. Pro každé úložiště (1–3) jsou čtyři pole:
+
+| Pole | K čemu |
+|---|---|
+| **Úložiště N — adresa složky (WebDAV)** | např. `https://nas.example.cz:5006/video/` nebo `https://cloud.example.cz/remote.php/dav/files/jmeno/Video/`. Prázdné = úložiště vypnuté. |
+| **Úložiště N — uživatel** / **heslo** | přihlášení k úložišti (HTTP Basic); bez hesla nech prázdné |
+| **Úložiště N — název u streamů** | např. `NAS` — ukáže se v kartě na zeleném štítku u streamu |
+
+Úložiště musí být dosažitelné **z Home Assistantu** (HA soubory prochází a přehrávačům je předává). Jak soubory pojmenovat, aby se k titulům přiřadily (rok u filmu, `S01E02` u dílu, složka s originálním názvem), je podrobně ve [wiki Kodi doplňku → Vlastní úložiště](https://github.com/matata86/plugin.video.nokturno/wiki/Vlastni-uloziste) — platí beze změny i tady.
+
 ## Přehrávání
 
 ![Nastavení — přehrávání](images/nastaveni-2-prehravani.png)

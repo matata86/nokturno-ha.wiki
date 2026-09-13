@@ -37,6 +37,16 @@ Dole v seznamu streamů (ať už je prázdný, nebo něco najde) je tlačítko *
 
 Spustí uvolněnější hledání, které najde i soubory s neobvyklým názvem, jaké běžný přísný filtr odmítne jako "podobný, ale jiný titul". Takové výsledky mají u sebe ikonku otazníku — jde o neověřenou shodu, posouzení názvu souboru nech na sobě (viz [Řešení problémů](Reseni-problemu)).
 
+## Soubory z vlastního úložiště
+
+Když máš v [Nastavení](Nastaveni#vlastní-úložiště) vyplněné úložiště, soubory, které k titulu patří, jsou v detailu **mezi streamy vždy první**, se **zeleným štítkem** s názvem úložiště. Dál se s nimi pracuje stejně jako s ostatními streamy:
+
+- **Přehrát v Kodi** — Kodi dostane přímý odkaz na soubor i s heslem k úložišti (v hlavičce). Doplněk v Kodi úložiště nastavené mít nemusí.
+- **Přehrát na jiném přehrávači** (TV, Chromecast, prohlížeč), **Poslat do mobilu** a **Kopírovat odkaz** — soubor jde přes Home Assistant: přehrávač dostane dočasný podepsaný odkaz na `/api/nokturno/storage/…` (platí 12 h, do mobilu 24 h), HA soubor stáhne z úložiště a pošle dál, přetáčení funguje. Heslo k úložišti z HA neodejde.
+- **Stáhnout** — stáhne soubor z úložiště do složky pro stahování (přes stejný podepsaný odkaz, platí 48 h).
+
+Nový soubor se v úložišti objeví nejpozději do hodiny (dashboard Nokturna ho umí ohlásit hned — viz [wiki Kodi doplňku](https://github.com/matata86/plugin.video.nokturno/wiki/Vlastni-uloziste#kdy-doplněk-uvidí-nový-soubor)).
+
 ## Sledované seriály
 
 Ikona oka u seriálu zapne/vypne sledování nových dílů. Na pozadí běží kontrola každých 6 hodin — nový díl se ohlásí, až **má i stream** (ne jen že byl odvysílaný), takže notifikace vždy znamená "jde se rovnou dívat", ne jen "vyšlo".

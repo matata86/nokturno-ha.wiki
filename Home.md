@@ -14,6 +14,7 @@ Integrace + karta **Nokturno** do Home Assistantu: jedno hledání ve WebShare, 
 ## V kostce
 
 Integrace sdílí zdroje i logiku s [Kodi doplňkem Nokturno](https://github.com/matata86/plugin.video.nokturno) — obě aplikace se chovají shodně a mají společnou [wiki tam s podrobným popisem jednotlivých zdrojů](https://github.com/matata86/plugin.video.nokturno/wiki/Zdroje-a-nastaveni) (WebShare, Sosáč, **Luna**, HellSpy, Sledujteto, vlastní databáze/TMDB) — vyplatí se ji přečíst, popisuje principy platné i tady.
+- **Vlastní úložiště** — až tři WebDAV složky (NAS, Nextcloud, server); soubory jsou u titulů mezi streamy první a pustí se v Kodi i na jiném přehrávači přes HA. Viz [Nastavení](Nastaveni#vlastní-úložiště) a [Používání](Pouzivani#soubory-z-vlastního-úložiště).
 
 Co je tu navíc oproti Kodi doplňku samotnému:
 
