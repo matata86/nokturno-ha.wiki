@@ -2,7 +2,7 @@
 
 Všechna pole jsou v **Nastavení → Zařízení a služby → Nokturno → Konfigurovat** (stejný formulář vyplňuješ i při prvním přidání integrace). Nic není povinné — vyplň jen zdroje, které skutečně používáš; zbytek klidně nech prázdný. Formulář je česky, slovensky i anglicky podle jazyka Home Assistantu, hesla se zadávají skrytě a ukládají se odděleně od předvoleb.
 
-Podrobný popis, **co jednotlivé zdroje (WebShare, Sosáč, Luna, HellSpy, Sledujteto) dělají a co dávají navíc** — obzvlášť Luna — je v [wiki Kodi doplňku, sekce Zdroje a nastavení](https://github.com/matata86/plugin.video.nokturno/wiki/Zdroje-a-nastaveni), platí beze změny i tady. Tahle stránka popisuje jen konkrétní **pole formuláře** v HA.
+Podrobný popis, **co jednotlivé zdroje (WebShare, Sosáč, Luna, HellSpy, Sledujteto, FastShare) dělají a co dávají navíc** — obzvlášť Luna — je v [wiki Kodi doplňku, sekce Zdroje a nastavení](https://github.com/matata86/plugin.video.nokturno/wiki/Zdroje-a-nastaveni), platí beze změny i tady. Tahle stránka popisuje jen konkrétní **pole formuláře** v HA.
 
 ## Účty a zdroje
 
@@ -13,6 +13,7 @@ Podrobný popis, **co jednotlivé zdroje (WebShare, Sosáč, Luna, HellSpy, Sled
 | **WebShare — e-mail** / **heslo (nebo uložený hash)** | Přihlášení k WebShare — přímé hledání a přehrávání. Heslo může být obyčejné, nebo 40znakový "salted hash" (stejný formát jako WebShare doplněk pro Stremio). |
 | **Streamuj.tv — uživatel (pro Sosáč)** / **heslo** | Přehrávač Sosáče — katalogy samotné jsou veřejné, tohle je potřeba jen pro skutečné přehrání streamů ze Sosáče. |
 | **Sledujteto — e-mail** / **heslo (přehrávání jen s Premium)** | Přihlášení k Sledujteto (od 3.0.0) — hledá se s každým účtem, přehrát jde jen s Premium. Rozlišení a zvuk posílá přímo jejich API. Podrobně viz [wiki Kodi doplňku](https://github.com/matata86/plugin.video.nokturno/wiki/Zdroje-a-nastaveni#sledujteto). |
+| **FastShare — uživatel** / **heslo (přehrání z kreditu nebo neomezeného tarifu)** | Přihlášení k FastShare (od 4.0.2) — hledá se i bez účtu, přehrání jde z kreditu (podle přenesených dat) nebo s neomezeným stahováním. Mimo Kodi (mobil, jiný přehrávač, stažení do HA) jde soubor přes Home Assistant, protože potřebuje cookie z přihlášení. Zvuk se z hlavičky čte jen s neomezeným stahováním. Podrobně viz [wiki Kodi doplňku](https://github.com/matata86/plugin.video.nokturno/wiki/Zdroje-a-nastaveni#fastshare). |
 | **Luna — adresa serveru** / **token** | Adresa (`http://IP:7126`) a přístupový token/adresa doplňku Luny — stejný princip jako v Kodi (setup stránka `http://IP-Luny:7126/setup`). Podrobně viz [wiki Kodi doplňku](https://github.com/matata86/plugin.video.nokturno/wiki/Zdroje-a-nastaveni#luna-absolute-cinema). |
 | **Klíč pro synchronizaci s Kodi** | Klíč pro [synchronizaci s Kodi doplňkem](Pouzivani#synchronizace-s-kodi) (zhlédnuto, rozkoukané, Můj seznam). Stejný klíč se pak zadává v Kodi doplňku → Nastavení → Synchronizace. |
 | **TMDB — API klíč** (nepovinné, jen bez Luny — pro české tituly a popisy) | Vlastní zdarma klíč z themoviedb.org. Bez Luny je hlavním zdrojem českých popisů/obsazení; **má přednost i před Lunou**, pokud je vyplněný (Luna pak zůstává jen zdrojem streamů). Návod na založení klíče je v [wiki Kodi doplňku](https://github.com/matata86/plugin.video.nokturno/wiki/Zdroje-a-nastaveni#vlastní-databáze-filmů-a-seriálů-tmdb). |
@@ -55,7 +56,7 @@ Až tři složky s vlastními soubory na WebDAV (NAS, Nextcloud, server) — od 
 
 ![Nastavení — torrenty](images/nastaveni-4-torrenty.png)
 
-Torrenty jsou **poslední záchrana** — použijí se, jen když žádný stream (WebShare/Sosáč/Luna/HellSpy/Sledujteto) nic nenajde.
+Torrenty jsou **poslední záchrana** — použijí se, jen když žádný stream (WebShare/Sosáč/Luna/HellSpy/Sledujteto/FastShare) nic nenajde.
 
 - **Prowlarr — adresa** a **API klíč** — pro hledání torrentů (tlačítko "Hledat torrenty" u titulu bez streamů).
 - **qBittorrent — adresa**, **jméno** (jen když web UI vyžaduje přihlášení) a **heslo** — kam se torrenty odesílají ke stažení.

@@ -39,7 +39,7 @@ Od verze 4.0 se názvy senzorů překládají podle jazyka Home Assistantu. Inst
 
 ## Potřebuju poslat podklady k chybě
 
-U integrace **⋮ → Stáhnout diagnostiku**. Hesla, účty i klíče (WebShare, Streamuj, Sledujteto, Trakt, Prowlarr, qBittorrent, úložiště, klíč pro synchronizaci) se do souboru nedostanou.
+U integrace **⋮ → Stáhnout diagnostiku**. Hesla, účty i klíče (WebShare, Streamuj, Sledujteto, FastShare, Trakt, Prowlarr, qBittorrent, úložiště, klíč pro synchronizaci) se do souboru nedostanou.
 
 ## Nic z tohohle nepomohlo
 
