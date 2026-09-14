@@ -29,6 +29,18 @@ Zkontroluj **Adresu mimo domácí síť (Tailscale/VPN)** v [Nastavení](Nastave
 
 `sync_key` musí být **stejný** na obou stranách — v HA integraci (Nastavení) i v Kodi doplňku (Nastavení → Synchronizace, kde se navíc zadává i adresa HA). Zkontroluj v Kodi, že je synchronizace zapnutá přepínačem, ne jen vyplněná.
 
+## Integrace hlásí „vyžaduje opravu"
+
+WebShare odmítl přihlášení (změněné heslo, zablokovaný účet). V **Nastavení → Zařízení a služby → Nokturno** klikni na **Opravit** a zadej e-mail a heslo znovu — heslo se před uložením ověří a integrace se sama znovu načte. Výpadek sítě nebo WebShare tenhle stav nespouští, jen skutečné odmítnutí přihlášení.
+
+## Senzory se jmenují jinak než v návodu
+
+Od verze 4.0 se názvy senzorů překládají podle jazyka Home Assistantu. Instalace z dřívějška si původní `entity_id` ponechají (`sensor.nokturno_stahovani`, `sensor.nokturno_nove_dily`, `sensor.nokturno_k_zhlednuti`); nová instalace v angličtině dostane třeba `sensor.nokturno_downloads`. Karta si senzor stahování najde sama, v automatizacích a vlastních kartách použij skutečné `entity_id` z *Nastavení → Entity*.
+
+## Potřebuju poslat podklady k chybě
+
+U integrace **⋮ → Stáhnout diagnostiku**. Hesla, účty i klíče (WebShare, Streamuj, Sledujteto, Trakt, Prowlarr, qBittorrent, úložiště, klíč pro synchronizaci) se do souboru nedostanou.
+
 ## Nic z tohohle nepomohlo
 
 Nahlas to na [Issues](https://github.com/matata86/nokturno-ha/issues) — napiš verzi integrace (HACS → Nokturno), co je zapnuté za zdroje a přesně co se stalo.

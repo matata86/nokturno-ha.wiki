@@ -22,6 +22,8 @@ Co je tu navíc oproti Kodi doplňku samotnému:
 - **Stahování do Home Assistantu** (ne jen do Kodi) a **odkazy do mobilu** přes Nabu Casa/VPN.
 - **Sledované seriály a "K zhlédnutí"** fungují jako automatizace na pozadí — kontrola nových dílů (každých 6 hodin) a kontrola dostupnosti (jednou denně, i pro Trakt.tv watchlist), s notifikací, když se něco objeví nebo přibude další zdroj.
 - **Synchronizace s Kodi** — zhlédnuto, rozkoukaná pozice a "Můj seznam" se sdílí obousměrně s Kodi doplňkem přes vlastní klíč.
+- **Česky, slovensky i anglicky** — formulář nastavení, popisy služeb i názvy senzorů podle jazyka Home Assistantu.
+- **Oprava přihlášení** — když WebShare odmítne heslo, integrace sama nabídne zadání údajů znovu (viz [Řešení problémů](Reseni-problemu#integrace-hlásí-vyžaduje-opravu)).
 
 ## Odkazy
 

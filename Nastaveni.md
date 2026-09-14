@@ -1,6 +1,6 @@
 # Nastavení
 
-Všechna pole jsou v **Nastavení → Zařízení a služby → Nokturno → Konfigurovat** (stejný formulář vyplňuješ i při prvním přidání integrace). Nic není povinné — vyplň jen zdroje, které skutečně používáš; zbytek klidně nech prázdný.
+Všechna pole jsou v **Nastavení → Zařízení a služby → Nokturno → Konfigurovat** (stejný formulář vyplňuješ i při prvním přidání integrace). Nic není povinné — vyplň jen zdroje, které skutečně používáš; zbytek klidně nech prázdný. Formulář je česky, slovensky i anglicky podle jazyka Home Assistantu, hesla se zadávají skrytě a ukládají se odděleně od předvoleb.
 
 Podrobný popis, **co jednotlivé zdroje (WebShare, Sosáč, Luna, HellSpy, Sledujteto) dělají a co dávají navíc** — obzvlášť Luna — je v [wiki Kodi doplňku, sekce Zdroje a nastavení](https://github.com/matata86/plugin.video.nokturno/wiki/Zdroje-a-nastaveni), platí beze změny i tady. Tahle stránka popisuje jen konkrétní **pole formuláře** v HA.
 
@@ -14,7 +14,7 @@ Podrobný popis, **co jednotlivé zdroje (WebShare, Sosáč, Luna, HellSpy, Sled
 | **Streamuj.tv — uživatel (pro Sosáč)** / **heslo** | Přehrávač Sosáče — katalogy samotné jsou veřejné, tohle je potřeba jen pro skutečné přehrání streamů ze Sosáče. |
 | **Sledujteto — e-mail** / **heslo (přehrávání jen s Premium)** | Přihlášení k Sledujteto (od 3.0.0) — hledá se s každým účtem, přehrát jde jen s Premium. Rozlišení a zvuk posílá přímo jejich API. Podrobně viz [wiki Kodi doplňku](https://github.com/matata86/plugin.video.nokturno/wiki/Zdroje-a-nastaveni#sledujteto). |
 | **Luna — adresa serveru** / **token** | Adresa (`http://IP:7126`) a přístupový token/adresa doplňku Luny — stejný princip jako v Kodi (setup stránka `http://IP-Luny:7126/setup`). Podrobně viz [wiki Kodi doplňku](https://github.com/matata86/plugin.video.nokturno/wiki/Zdroje-a-nastaveni#luna-absolute-cinema). |
-| **sync_key** | Klíč pro [synchronizaci s Kodi doplňkem](Pouzivani#synchronizace-s-kodi) (zhlédnuto, rozkoukané, Můj seznam). Stejný klíč se pak zadává v Kodi doplňku → Nastavení → Synchronizace. |
+| **Klíč pro synchronizaci s Kodi** | Klíč pro [synchronizaci s Kodi doplňkem](Pouzivani#synchronizace-s-kodi) (zhlédnuto, rozkoukané, Můj seznam). Stejný klíč se pak zadává v Kodi doplňku → Nastavení → Synchronizace. |
 | **TMDB — API klíč** (nepovinné, jen bez Luny — pro české tituly a popisy) | Vlastní zdarma klíč z themoviedb.org. Bez Luny je hlavním zdrojem českých popisů/obsazení; **má přednost i před Lunou**, pokud je vyplněný (Luna pak zůstává jen zdrojem streamů). Návod na založení klíče je v [wiki Kodi doplňku](https://github.com/matata86/plugin.video.nokturno/wiki/Zdroje-a-nastaveni#vlastní-databáze-filmů-a-seriálů-tmdb). |
 
 Bez jediného vyplněného zdroje výše katalog a hledání titulů pořád fungují — jen anglicky přes Cinemetu (poslední článek řetězce databáze filmů). Skutečné přehrání ale vždy potřebuje aspoň jeden zdroj streamů.
@@ -40,7 +40,7 @@ Až tři složky s vlastními soubory na WebDAV (NAS, Nextcloud, server) — od 
 - **Preferovat prostorový zvuk (5.1 a víc)**.
 - **Skrýt SD streamy**.
 - **Max. datový tok** (Mb/s, 0 = bez omezení).
-- **Řazení streamů** — `source` (podle zdroje) / `quality` (nejlepší kvalita první) / `size_desc` / `size_asc`.
+- **Řazení streamů** — `source` (podle zdroje) / `quality` (nejlepší kvalita první) / `size_desc` (největší soubory první, výchozí) / `size_asc`.
 
 ## Stahování, VPN a oznámení
 
@@ -61,6 +61,6 @@ Torrenty jsou **poslední záchrana** — použijí se, jen když žádný strea
 - **qBittorrent — adresa**, **jméno** (jen když web UI vyžaduje přihlášení) a **heslo** — kam se torrenty odesílají ke stažení.
 - **Hledat i na HellSpy** — přepínač, jestli se má HellSpy zapojit do hledání streamů.
 - **Upozornit N dní před koncem předplatného WebShare** (0 = vypnuto) — posuvník, kolik dní předem hlásit blížící se konec VIP.
-- **stats_enabled** — anonymní, agregovaná telemetrie (od 3.0.0 i které zdroje máš zapnuté, bez účtů) (žádné přihlašovací údaje, žádná IP, žádný obsah hledání) — jde vypnout tímhle přepínačem.
+- **Posílat anonymní statistiky** — anonymní, agregovaná telemetrie (od 3.0.0 i které zdroje máš zapnuté, bez účtů) (žádné přihlašovací údaje, žádná IP, žádný obsah hledání) — jde vypnout tímhle přepínačem.
 
 Pokračuj na [Používání](Pouzivani).
