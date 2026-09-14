@@ -27,6 +27,7 @@ Co je tu navíc oproti Kodi doplňku samotnému:
 
 - Repozitář: <https://github.com/matata86/nokturno-ha>
 - Kodi doplněk (stejné zdroje, přehrávání přímo v Kodi): <https://github.com/matata86/plugin.video.nokturno>
+- Stremio doplněk (i Nuvio): <https://github.com/matata86/nokturno-stremio>
 - Addony pro Home Assistant (Luna, Sosáč proxy): <https://github.com/matata86/ha-addons>
 
 ---

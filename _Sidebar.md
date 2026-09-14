@@ -9,3 +9,4 @@
 ---
 [Repozitář](https://github.com/matata86/nokturno-ha)
 [Kodi doplněk](https://github.com/matata86/plugin.video.nokturno)
+[Stremio](https://github.com/matata86/nokturno-stremio)
