@@ -24,6 +24,7 @@ Zkontroluj **Adresu mimo domácí síť (Tailscale/VPN)** v [Nastavení](Nastave
 
 - Ověř, že vybraná entita v **Výchozí přehrávač (Kodi)** odpovídá zařízení, na kterém běží [Kodi doplněk Nokturno](https://github.com/matata86/plugin.video.nokturno) — integrace hraje přes `plugin://plugin.video.nokturno/…`, takže doplněk tam musí být nainstalovaný.
 - Zkontroluj, že Kodi entita v HA je dostupná (ne "unavailable") — typicky vyžaduje zapnuté ovládání přes web server/JSON-RPC v Kodi nastavení sítě.
+- Pokud sám přenos vypadá spuštěný, ale v Kodi se nic neděje nebo spadne, jde spíš o problém na straně Kodi doplňku než HA integrace — na tom zařízení pošli **Nastavení Nokturna v Kodi → Pokročilé → Odeslat log Kodi** (viz [Potřebuju poslat podklady k chybě](#potřebuju-poslat-podklady-k-chybě) níže).
 
 ## Synchronizace s Kodi nefunguje
 
@@ -40,6 +41,10 @@ Od verze 4.0 se názvy senzorů překládají podle jazyka Home Assistantu. Inst
 ## Potřebuju poslat podklady k chybě
 
 U integrace **⋮ → Stáhnout diagnostiku**. Hesla, účty i klíče (WebShare, Streamuj, Sledujteto, FastShare, Trakt, Prowlarr, qBittorrent, úložiště, klíč pro synchronizaci) se do souboru nedostanou.
+
+Jde-li o problém při přehrávání v Kodi (ne v samotné integraci), přidej k tomu i log z Kodi:
+[Nastavení doplňku v Kodi → Pokročilé → Odeslat log Kodi](https://github.com/matata86/plugin.video.nokturno/wiki/Reseni-problemu#nic-z-tohohle-nepomohlo--jak-nahlásit-chybu)
+pošle po potvrzení posledních ~500 KB `kodi.log` na server.
 
 ## Nic z tohohle nepomohlo
 
