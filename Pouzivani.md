@@ -4,12 +4,13 @@
 
 ![Karta Nokturno](images/karta-hlavni.png)
 
-Shora dolů:
+Karta má záložky **Domů**, **Knihovna** a **Stažené**. Na úvodní obrazovce shora dolů:
 
 - **Vyhledávací pole** s tlačítkem **Hledat** — jedno hledání pro filmy i seriály napříč všemi nastavenými zdroji.
 - **Historie posledních 10 hledání** (chipy pod polem) — klepnutím se hledání spustí znovu, křížkem se historie smaže.
 - **Pokračovat ve sledování** — rozkoukané filmy a rozkoukané seriály (dlaždice s plakátem). Zůstává vidět i chvíli po vypnutí obou Kodi — poslední známý stav se cachuje, takže karta nezůstane prázdná jen proto, že zrovna žádné Kodi neodpovědělo.
-- **K zhlédnutí** — vlastní seznam ("chci vidět") i propojený Trakt.tv watchlist. Titul, který zatím nikde není (**"zatím ne"**), se automaticky hlídá na pozadí — jakmile se objeví první stream, nebo později přibude další zdroj, přijde notifikace.
+- **Můj seznam** (od 5.2.5) — oblíbené tituly sdílené s Kodi; přidáš ho tlačítkem v hlavičce detailu, u položky v **Hlídané** jde titul jedním klepnutím přesunout do Mého seznamu (přestane se hlídat).
+- **Hlídané** (dříve „K zhlédnutí“) — vlastní seznam ("chci vidět") i propojený Trakt.tv watchlist. Titul, který zatím nikde není (**"zatím ne"**), se automaticky hlídá na pozadí — jakmile se objeví první stream, nebo později přibude další zdroj, přijde notifikace.
 - **Sledované seriály** — seriály, u kterých je zapnuté sledování nových dílů; ikonky vpravo přepínají sledování a otevírají poslední díl.
 - **Stažené** — soubory stažené do Home Assistantu, s tlačítky přehrát / poslat do mobilu / smazat.
 
@@ -49,7 +50,7 @@ Nový soubor se v úložišti objeví nejpozději do hodiny (dashboard Nokturna 
 
 ## Sledované seriály
 
-Ikona oka u seriálu zapne/vypne sledování nových dílů. Na pozadí běží kontrola každých 6 hodin — nový díl se ohlásí, až **má i stream** (ne jen že byl odvysílaný), takže notifikace vždy znamená "jde se rovnou dívat", ne jen "vyšlo".
+Ikona oka u seriálu zapne/vypne sledování nových dílů. Na pozadí běží kontrola každých 6 hodin — nový díl se ohlásí, až **má i stream** (ne jen že byl odvysílaný). Díl bez data vydání se počítá za neodvysílaný (od 6.2.9), takže se nehledají díly, které se teprve natáčejí. Chybí-li ve zdrojích díly uprostřed sezóny, kontrola zkusí i nejnovější sezónu (od 5.4.1), takže notifikace vždy znamená "jde se rovnou dívat", ne jen "vyšlo".
 
 ## K zhlédnutí (watchlist)
 
@@ -61,6 +62,14 @@ Kombinuje vlastní ruční seznam a (je-li propojený) Trakt.tv watchlist. Kontr
 ## Stahování a odkazy do mobilu
 
 Tlačítko stáhnout u streamu stáhne soubor (i s titulky) do složky nastavené v [Nastavení](Nastaveni#stahování-vpn-a-oznámení). Tlačítko "poslat do mobilu" pošle odkaz přes vybranou `notify` službu — mimo domácí síť funguje díky nastavené VPN/Tailscale adrese.
+
+## Stav zdrojů
+
+`sensor.nokturno_stav_zdroju` (od 6.3.2) ukazuje, které zdroje potřebují zásah: vypršelé předplatné WebShare, účet bez VIP, pauza HellSpy po HTTP 429, Luna, která neběží, Sledujteto bez Premium, došlý kredit FastShare, nespárovaný CZtor, nedostupné úložiště. Hodnota je počet takových zdrojů, **0 = vše v pořádku**, takže se na to dá pověsit automatizace jedním porovnáním. V atributech je u každého zdroje úroveň (`ok`/`warn`/`fail`), kód příčiny a čísla. Senzor se neptá po síti, čte uložený stav obnovovaný každých 6 hodin.
+
+## Služby jen pro správce
+
+`nokturno.delete_file` a `nokturno.share_file` (od 6.1.6) smí spustit jen správce Home Assistantu; volání z automatizace nebo skriptu (bez uživatele) projde dál. Přehrání a stažení streamu z karty jede podle adresy streamu, na který jsi klikl, ne podle pořadí — přehraje se vždy vybraný soubor.
 
 ## Synchronizace s Kodi
 

@@ -25,6 +25,10 @@ Integrace hraje výsledky přes `plugin://plugin.video.nokturno/…` — potřeb
 
 ## Aktualizace
 
-HACS nabídne aktualizaci integrace i karty automaticky. Po aktualizaci se **cache API sama vymaže** (stejně jako u Kodi doplňku) — staré odpovědi zdrojů se nedrží až do vypršení platnosti.
+HACS nabídne aktualizaci integrace i karty automaticky. Aktuální stabilní řada je **6.3.x**. Po aktualizaci restartuj Home Assistant a mobilní aplikaci úplně zavři a otevři znovu, ať si stáhne novou verzi karty.
+
+**Aktualizace se v HACS neukázala?** HACS obnovuje data vlastních (ručně přidaných) repozitářů jen jednou za 48 hodin, takže nové vydání může chvíli trvat. Vynutíš to v HACS → Nokturno → tři tečky → **Update information** (Aktualizovat informace); pak se nabídne **Aktualizovat**.
+
+ Po aktualizaci se **cache API sama vymaže** (stejně jako u Kodi doplňku) — staré odpovědi zdrojů se nedrží až do vypršení platnosti.
 
 Pokračuj na [Nastavení](Nastaveni).

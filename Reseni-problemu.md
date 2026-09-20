@@ -34,6 +34,18 @@ Zkontroluj **Adresu mimo domácí síť (Tailscale/VPN)** v [Nastavení](Nastave
 
 WebShare odmítl přihlášení (změněné heslo, zablokovaný účet). V **Nastavení → Zařízení a služby → Nokturno** klikni na **Opravit** a zadej e-mail a heslo znovu — heslo se před uložením ověří a integrace se sama znovu načte. Výpadek sítě nebo WebShare tenhle stav nespouští, jen skutečné odmítnutí přihlášení.
 
+## HACS nenabízí novou verzi
+
+HACS obnovuje data ručně přidaných repozitářů jen jednou za 48 hodin. Vynuť to: HACS → Nokturno → tři tečky → **Update information**, pak **Aktualizovat**, restart HA a úplné zavření a znovuotevření mobilní aplikace.
+
+## Stav zdrojů hlásí nespárovaný CZtor
+
+Otevři Nastavení integrace, zapni přepínač CZtor a spáruj zařízení PINem z `cztor.com/activate` (viz [Nastavení](Nastaveni#cztor)). Vypršelý PIN vyžádej znovu.
+
+## Notifikace o novém dílu nepřišla, i když seriál vyšel
+
+Kontrola hlásí jen díly, které už vyšly (mají datum vydání) a mají stream. Díl, u kterého TMDB datum ještě nemá, se nehlídá, dokud se neobjeví.
+
 ## Senzory se jmenují jinak než v návodu
 
 Od verze 4.0 se názvy senzorů překládají podle jazyka Home Assistantu. Instalace z dřívějška si původní `entity_id` ponechají (`sensor.nokturno_stahovani`, `sensor.nokturno_nove_dily`, `sensor.nokturno_k_zhlednuti`); nová instalace v angličtině dostane třeba `sensor.nokturno_downloads`. Karta si senzor stahování najde sama, v automatizacích a vlastních kartách použij skutečné `entity_id` z *Nastavení → Entity*.
