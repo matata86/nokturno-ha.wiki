@@ -36,4 +36,4 @@ Co je tu navíc oproti Kodi doplňku samotnému:
 
 ---
 
-**Podpoř autora:** [PayPal](https://paypal.me/matata86) · Bitcoin `bc1qhjwt8xxmuym0xsd50yfpvjph00386uz73gqwlc`
+☕ **Podpoř autora:** [Ko-fi](https://ko-fi.com/matata86) · [PayPal](https://paypal.me/matata86) · Bitcoin `bc1qhjwt8xxmuym0xsd50yfpvjph00386uz73gqwlc`
