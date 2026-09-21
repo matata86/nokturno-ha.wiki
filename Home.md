@@ -23,7 +23,7 @@ Co je tu navíc oproti Kodi doplňku samotnému:
 - **Sledované seriály a "K zhlédnutí"** fungují jako automatizace na pozadí — kontrola nových dílů (každých 6 hodin, hlídají se jen už odvysílané díly) a kontrola dostupnosti (jednou denně, i pro Trakt.tv watchlist), s notifikací, když se něco objeví nebo přibude další zdroj.
 - **CZtor jako sedmý zdroj** (od 6.0.0) — párování PINem přímo v nastavení integrace, heslo integrace nikdy nevidí. Viz [Nastavení](Nastaveni#cztor).
 - **Stav zdrojů** — `sensor.nokturno_stav_zdroju` (od 6.3.2) hlásí, který zdroj potřebuje zásah (vypršelé předplatné, nespárovaný CZtor, Luna, která neběží…); hodnota `0` = vše v pořádku.
-- **Synchronizace s Kodi** — zhlédnuto, rozkoukaná pozice a "Můj seznam" se sdílí obousměrně s Kodi doplňkem přes vlastní klíč.
+- **Synchronizace s Kodi** — zhlédnuto, rozkoukaná pozice, „Můj seznam“ a historie se sdílí obousměrně s Kodi doplňkem, doma přes klíč, **kdekoli přes skupinu na dashboardu** (od 6.6.0, kód skupiny).
 - **Česky, slovensky i anglicky** — formulář nastavení, popisy služeb i názvy senzorů podle jazyka Home Assistantu.
 - **Oprava přihlášení** — když WebShare odmítne heslo, integrace sama nabídne zadání údajů znovu (viz [Řešení problémů](Reseni-problemu#integrace-hlásí-vyžaduje-opravu)).
 
@@ -36,4 +36,4 @@ Co je tu navíc oproti Kodi doplňku samotnému:
 
 ---
 
-☕ **Podpoř autora:** [Ko-fi](https://ko-fi.com/matata86) · [PayPal](https://paypal.me/matata86) · Bitcoin `bc1qhjwt8xxmuym0xsd50yfpvjph00386uz73gqwlc`
+**Podpoř autora:** [PayPal](https://paypal.me/matata86) · Bitcoin `bc1qhjwt8xxmuym0xsd50yfpvjph00386uz73gqwlc`

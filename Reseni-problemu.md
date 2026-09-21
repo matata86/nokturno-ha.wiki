@@ -30,6 +30,8 @@ Zkontroluj **Adresu mimo domácí síť (Tailscale/VPN)** v [Nastavení](Nastave
 
 `sync_key` musí být **stejný** na obou stranách — v HA integraci (Nastavení) i v Kodi doplňku (Nastavení → Synchronizace, kde se navíc zadává i adresa HA). Zkontroluj v Kodi, že je synchronizace zapnutá přepínačem, ne jen vyplněná.
 
+Přes skupinu na dashboardu (Kodi mimo domácí síť) musí být v poli *Kód skupiny* týž kód `NKT-XXXX-XXXX-XXXX-XXXX`, který ukázalo první Kodi po *Založit skupinu*. Prázdné pole = Home Assistant do skupiny nevstupuje.
+
 ## Integrace hlásí „vyžaduje opravu"
 
 WebShare odmítl přihlášení (změněné heslo, zablokovaný účet). V **Nastavení → Zařízení a služby → Nokturno** klikni na **Opravit** a zadej e-mail a heslo znovu — heslo se před uložením ověří a integrace se sama znovu načte. Výpadek sítě nebo WebShare tenhle stav nespouští, jen skutečné odmítnutí přihlášení.

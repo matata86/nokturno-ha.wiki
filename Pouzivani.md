@@ -73,6 +73,11 @@ Tlačítko stáhnout u streamu stáhne soubor (i s titulky) do složky nastaven�
 
 ## Synchronizace s Kodi
 
-Zhlédnuto, rozkoukaná pozice (i konkrétní čas) a **Můj seznam** se sdílí obousměrně mezi HA integrací a Kodi doplňkem přes stejný `sync_key` (viz [Nastavení](Nastaveni#účty-a-zdroje)). Běží na pozadí, žádná ruční akce není potřeba.
+Zhlédnuto, rozkoukaná pozice (i konkrétní čas), **Můj seznam** a historie hledání se sdílí obousměrně s Kodi doplňkem. Vedou k tomu dvě cesty, které jde používat současně (Nastavení integrace → sekce *Synchronizace s Kodi*):
+
+- **Kodi v domácí síti** — přímo přes `sync_key` (Kodi: *Nastavení → Synchronizace → Středisko: Home Assistant*).
+- **Kodi kdekoli** (od 6.6.0) — přes skupinu na dashboardu Nokturna: první Kodi skupinu založí a ukáže kód `NKT-XXXX-XXXX-XXXX-XXXX`, ten zadáš do pole *Kód skupiny*. Home Assistant se stane dalším členem skupiny a přebírá změny i od Kodi mimo domácí síť. Data jsou zašifrovaná a server je nepřečte.
+
+Co se sdílí, jde vypnout zvlášť (zhlédnuto, Můj seznam, historie). Běží na pozadí, žádná ruční akce není potřeba.
 
 Pokračuj na [Řešení problémů](Reseni-problemu), pokud něco nefunguje podle očekávání.
