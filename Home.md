@@ -1,6 +1,6 @@
 # Nokturno pro Home Assistant — wiki
 
-Integrace + karta **Nokturno** do Home Assistantu: jedno hledání ve WebShare, Sosáči, Luně, na HellSpy, Sledujteto, FastShare a CZtoru, přehrání v Kodi, stahování s titulky, odkazy do mobilu, sledované seriály a seznam k zhlédnutí i pro filmy, které teprve vyjdou.
+Integrace + karta **Nokturno** do Home Assistantu: jedno hledání ve WebShare, Sosáči, Luně, na HellSpy, Sledujteto, FastShare, CZtoru a Přehraj.to, přehrání v Kodi, stahování s titulky, odkazy do mobilu, sledované seriály a seznam k zhlédnutí i pro filmy, které teprve vyjdou.
 
 ![Karta Nokturno](images/karta-hlavni.png)
 
@@ -13,7 +13,7 @@ Integrace + karta **Nokturno** do Home Assistantu: jedno hledání ve WebShare, 
 
 ## V kostce
 
-Integrace sdílí zdroje i logiku s [Kodi doplňkem Nokturno](https://github.com/matata86/plugin.video.nokturno) — obě aplikace se chovají shodně a mají společnou [wiki tam s podrobným popisem jednotlivých zdrojů](https://github.com/matata86/plugin.video.nokturno/wiki/Zdroje-a-nastaveni) (WebShare, Sosáč, **Luna**, HellSpy, Sledujteto, FastShare, **CZtor**, vlastní databáze/TMDB) — vyplatí se ji přečíst, popisuje principy platné i tady.
+Integrace sdílí zdroje i logiku s [Kodi doplňkem Nokturno](https://github.com/matata86/plugin.video.nokturno) — obě aplikace se chovají shodně a mají společnou [wiki tam s podrobným popisem jednotlivých zdrojů](https://github.com/matata86/plugin.video.nokturno/wiki/Zdroje-a-nastaveni) (WebShare, Sosáč, **Luna**, HellSpy, Sledujteto, FastShare, **CZtor**, Přehraj.to, vlastní databáze/TMDB) — vyplatí se ji přečíst, popisuje principy platné i tady.
 - **Vlastní úložiště** — až tři WebDAV složky (NAS, Nextcloud, server); soubory jsou u titulů mezi streamy první a pustí se v Kodi i na jiném přehrávači přes HA. Viz [Nastavení](Nastaveni#vlastní-úložiště) a [Používání](Pouzivani#soubory-z-vlastního-úložiště).
 
 Co je tu navíc oproti Kodi doplňku samotnému:
@@ -22,7 +22,7 @@ Co je tu navíc oproti Kodi doplňku samotnému:
 - **Stahování do Home Assistantu** (ne jen do Kodi) a **odkazy do mobilu** přes Nabu Casa/VPN.
 - **Sledované seriály a "K zhlédnutí"** fungují jako automatizace na pozadí — kontrola nových dílů (každých 6 hodin, hlídají se jen už odvysílané díly) a kontrola dostupnosti (jednou denně, i pro Trakt.tv watchlist), s notifikací, když se něco objeví nebo přibude další zdroj.
 - **CZtor jako sedmý zdroj** (od 6.0.0) — párování PINem přímo v nastavení integrace, heslo integrace nikdy nevidí. Viz [Nastavení](Nastaveni#cztor).
-- **Přehraj.to** (osmý zdroj, od Kodi 7.0.0) je zatím jen v doplňku pro Kodi; integrace pro Home Assistant ho v nastavení nenabízí.
+- **Přehraj.to jako osmý zdroj** (od 7.1.0) — přepínač v nastavení integrace zapnutý ve výchozím stavu, **funguje i bez účtu** (první strana výsledků a překódovaný soubor v 1080p). Nepovinný Premium účet (pole e-mail/heslo) přidá stránkování a původní soubor včetně 4K. Viz [Nastavení](Nastaveni#přehrajto).
 - **Stav zdrojů** — `sensor.nokturno_stav_zdroju` (od 6.3.2) hlásí, který zdroj potřebuje zásah (vypršelé předplatné, nespárovaný CZtor, Luna, která neběží…); hodnota `0` = vše v pořádku.
 - **Synchronizace s Kodi** — zhlédnuto, rozkoukaná pozice, „Můj seznam“ a historie se sdílí obousměrně s Kodi doplňkem, doma přes klíč, **kdekoli přes skupinu na dashboardu** (od 6.6.0, kód skupiny).
 - **Česky, slovensky i anglicky** — formulář nastavení, popisy služeb i názvy senzorů podle jazyka Home Assistantu.

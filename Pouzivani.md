@@ -28,7 +28,7 @@ Pokud dotaz najde jak filmy, tak seriály, nabídnou se přepínačem obě kateg
 - Ikona záložky vpravo nahoře přidá/odebere titul ze seznamu **K zhlédnutí**.
 - **Hledat torrenty** — tlačítko pro dohledání přes Prowlarr, jen na vyžádání (viz [Nastavení](Nastaveni#torrenty-prowlarr-qbittorrent)).
 - Ikona zeměkoule u streamu = hraje i mimo domácí síť.
-- Barevný štítek u každého streamu (HellSpy, WebShare, Sosáč, Luna, Sledujteto, FastShare) říká zdroj; u streamu jsou tlačítka **přehrát v Kodi**, **poslat do mobilu**, **stáhnout**, **zkopírovat odkaz**.
+- Barevný štítek u každého streamu (HellSpy, WebShare, Sosáč, Luna, Sledujteto, FastShare, Přehraj.to) říká zdroj; u streamu jsou tlačítka **přehrát v Kodi**, **poslat do mobilu**, **stáhnout**, **zkopírovat odkaz**.
 
 ### Když automatické hledání nestačí
 
@@ -65,7 +65,7 @@ Tlačítko stáhnout u streamu stáhne soubor (i s titulky) do složky nastaven�
 
 ## Stav zdrojů
 
-`sensor.nokturno_stav_zdroju` (od 6.3.2) ukazuje, které zdroje potřebují zásah: vypršelé předplatné WebShare, účet bez VIP, pauza HellSpy po HTTP 429, Luna, která neběží, Sledujteto bez Premium, došlý kredit FastShare, nespárovaný CZtor, nedostupné úložiště. Hodnota je počet takových zdrojů, **0 = vše v pořádku**, takže se na to dá pověsit automatizace jedním porovnáním. V atributech je u každého zdroje úroveň (`ok`/`warn`/`fail`), kód příčiny a čísla. Senzor se neptá po síti, čte uložený stav obnovovaný každých 6 hodin.
+`sensor.nokturno_stav_zdroju` (od 6.3.2) ukazuje, které zdroje potřebují zásah: vypršelé předplatné WebShare, účet bez VIP, pauza HellSpy po HTTP 429, Luna, která neběží, Sledujteto bez Premium, došlý kredit FastShare, nespárovaný CZtor, pauza Přehraj.to po HTTP 429, nedostupné úložiště. Hodnota je počet takových zdrojů, **0 = vše v pořádku**, takže se na to dá pověsit automatizace jedním porovnáním. V atributech je u každého zdroje úroveň (`ok`/`warn`/`fail`), kód příčiny a čísla. Senzor se neptá po síti, čte uložený stav obnovovaný každých 6 hodin.
 
 ## Služby jen pro správce
 
