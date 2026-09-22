@@ -2,7 +2,21 @@
 
 Všechna pole jsou v **Nastavení → Zařízení a služby → Nokturno → Konfigurovat** (stejný formulář vyplňuješ i při prvním přidání integrace). Nic není povinné — vyplň jen zdroje, které skutečně používáš; zbytek klidně nech prázdný. Formulář je česky, slovensky i anglicky podle jazyka Home Assistantu, hesla se zadávají skrytě a ukládají se odděleně od předvoleb.
 
-Podrobný popis, **co jednotlivé zdroje (WebShare, Sosáč, Luna, HellSpy, Sledujteto, FastShare, CZtor, Přehraj.to) dělají a co dávají navíc** — obzvlášť Luna — je v [wiki Kodi doplňku, sekce Zdroje a nastavení](https://github.com/matata86/plugin.video.nokturno/wiki/Zdroje-a-nastaveni), platí beze změny i tady. Tahle stránka popisuje jen konkrétní **pole formuláře** v HA.
+Vlastní úložiště je hlavní funkce integrace, viz [Vlastní úložiště](#vlastní-úložiště) níž. Podrobný popis, **co jednotlivé volitelné zdroje z internetu (WebShare, Sosáč, Luna, HellSpy, Sledujteto, FastShare, CZtor, Přehraj.to) dělají a co dávají navíc** — obzvlášť Luna — je v [wiki Kodi doplňku, sekce Zdroje a nastavení](https://github.com/matata86/plugin.video.nokturno/wiki/Zdroje-a-nastaveni), platí beze změny i tady. Tahle stránka popisuje jen konkrétní **pole formuláře** v HA.
+
+## Vlastní úložiště
+
+Až tři složky s vlastními soubory na WebDAV (NAS, Nextcloud, server) — od verze **3.1.1**. Pro každé úložiště (1–3) jsou čtyři pole:
+
+| Pole | K čemu |
+|---|---|
+| **Úložiště N — adresa složky (WebDAV)** | např. `https://nas.example.cz:5006/video/` nebo `https://cloud.example.cz/remote.php/dav/files/jmeno/Video/`. Prázdné = úložiště vypnuté. |
+| **Úložiště N — uživatel** / **heslo** | přihlášení k úložišti (HTTP Basic); bez hesla nech prázdné |
+| **Úložiště N — název u streamů** | např. `NAS` — ukáže se v kartě na zeleném štítku u streamu |
+
+Úložiště musí být dosažitelné **z Home Assistantu** (HA soubory prochází a přehrávačům je předává). Jak soubory pojmenovat, aby se k titulům přiřadily (rok u filmu, `S01E02` u dílu, složka s originálním názvem), je podrobně ve [wiki Kodi doplňku → Vlastní úložiště](https://github.com/matata86/plugin.video.nokturno/wiki/Vlastni-uloziste) — platí beze změny i tady.
+
+## Volitelné zdroje z internetu
 
 ## Účty a zdroje
 
@@ -32,18 +46,6 @@ Zapni přepínač **CZtor** v nastavení integrace. Bez spárování se otevře 
 3. Nepotvrzený PIN hlásí chybu (nejdřív ho potvrď na webu), vypršelý PIN je potřeba vyžádat nový. Odškrtnutím přepínače se CZtor vypne a formulář se uloží bez párování.
 
 Heslo integrace nikdy nevidí, uloží se jen tokeny (`.storage/nokturno/cztor_session.json`). Zda je účet spárovaný, ukáže [`sensor.nokturno_stav_zdroju`](Pouzivani#stav-zdrojů).
-
-## Vlastní úložiště
-
-Až tři složky s vlastními soubory na WebDAV (NAS, Nextcloud, server) — od verze **3.1.1**. Pro každé úložiště (1–3) jsou čtyři pole:
-
-| Pole | K čemu |
-|---|---|
-| **Úložiště N — adresa složky (WebDAV)** | např. `https://nas.example.cz:5006/video/` nebo `https://cloud.example.cz/remote.php/dav/files/jmeno/Video/`. Prázdné = úložiště vypnuté. |
-| **Úložiště N — uživatel** / **heslo** | přihlášení k úložišti (HTTP Basic); bez hesla nech prázdné |
-| **Úložiště N — název u streamů** | např. `NAS` — ukáže se v kartě na zeleném štítku u streamu |
-
-Úložiště musí být dosažitelné **z Home Assistantu** (HA soubory prochází a přehrávačům je předává). Jak soubory pojmenovat, aby se k titulům přiřadily (rok u filmu, `S01E02` u dílu, složka s originálním názvem), je podrobně ve [wiki Kodi doplňku → Vlastní úložiště](https://github.com/matata86/plugin.video.nokturno/wiki/Vlastni-uloziste) — platí beze změny i tady.
 
 ## Přehrávání
 
