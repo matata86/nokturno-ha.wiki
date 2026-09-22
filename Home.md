@@ -28,6 +28,15 @@ Co je tu navíc oproti Kodi doplňku samotnému:
 - **Česky, slovensky i anglicky** — formulář nastavení, popisy služeb i názvy senzorů podle jazyka Home Assistantu.
 - **Oprava přihlášení** — když WebShare odmítne heslo, integrace sama nabídne zadání údajů znovu (viz [Řešení problémů](Reseni-problemu#integrace-hlásí-vyžaduje-opravu)).
 
+## Právní upozornění
+
+Nokturno je především přehrávač a správce **vlastního úložiště** — obsahu, který si
+uživatel sám nahraje a zpřístupní (např. přes WebDAV). Vyhledávače třetích stran
+(WebShare, Sosáč, HellSpy, Sledujteto, FastShare, Přehraj.to, CZtor, Luna,
+OpenSubtitles) jsou jen volitelná doplňková služba — integrace sama žádný obsah
+nehostuje. Plný text se zobrazí při prvním kroku přidání integrace (souhlas je
+povinný) a je trvale na <https://nokturno.tailf0014.ts.net/terms>.
+
 ## Odkazy
 
 - Repozitář: <https://github.com/matata86/nokturno-ha>
