@@ -36,7 +36,7 @@ uživatel sám nahraje a zpřístupní (např. přes WebDAV). Vyhledávače tře
 (WebShare, Sosáč, HellSpy, Sledujteto, FastShare, Přehraj.to, CZtor, Luna,
 OpenSubtitles) jsou jen volitelná doplňková služba — integrace sama žádný obsah
 nehostuje. Plný text se zobrazí při prvním kroku přidání integrace (souhlas je
-povinný) a je trvale na <https://nokturno.tailf0014.ts.net/terms>.
+povinný) a je trvale na <https://nokturno.stream/terms>.
 
 ## Odkazy
 
