@@ -1,65 +1,62 @@
 # Řešení problémů
 
-Většina principů je shodná s Kodi doplňkem — podrobnosti jsou v jeho [wiki, sekce Řešení problémů](https://github.com/matata86/plugin.video.nokturno/wiki/Reseni-problemu) (chybějící jazyk zvuku u streamu, nabídnutý jiný titul, žánry anglicky apod. — vše platí beze změny i tady, protože integrace sdílí stejné knihovny zdrojů). Tahle stránka se soustředí na věci specifické pro Home Assistant.
+Návody k nejčastějším problémům jsou v **[nápovědě Nokturna](https://matata86.github.io/nokturno-napoveda/)**. Tady najdeš odkaz ke každému problému. Když nic nepomůže, napiš do [facebookové skupiny Nokturno](https://www.facebook.com/groups/nokturno).
 
-## "Pokračovat ve sledování" je prázdné, i když mám rozkoukaný film
-
-Karta cachuje poslední známý stav a zobrazuje ho i chvíli po vypnutí/nedostupnosti obou Kodi. Pokud je prázdné i tak, zkontroluj, že integrace Kodi v HA vůbec vidí zařízení (`media_player.kodi_…` musí existovat a být dostupné aspoň jednou, aby se stav měl z čeho cachovat).
-
-## Karta nereaguje na kliknutí / vypadá zaseklá
-
-Zkus **Vymazat cache** integrace (Nastavení → Zařízení a služby → Nokturno → tři tečky, nebo služba `nokturno.clear_cache`) — cache se navíc automaticky maže při každé aktualizaci verze, takže tohle by mělo být potřeba jen výjimečně.
-
-## Notifikace nechodí
-
-- Ověř, že je v [Nastavení](Nastaveni#stahování-vpn-a-oznámení) vyplněná platná `notify.` služba — prázdné pole neznamená "nic", ale "poslat jako notifikaci přímo v Home Assistantu" (persistent notification), ne do mobilu.
-- Sledování nových dílů běží jednou za 6 hodin, kontrola watchlistu jednou denně — notifikace tedy nepřijde okamžitě po vydání dílu/filmu, ale až při nejbližší kontrole.
-- Ruční spuštění kontroly: služba `nokturno.check_series` (nové díly) nebo `nokturno.trakt_watchlist` (k zhlédnutí).
-
-## Odkaz do mobilu nefunguje mimo domácí síť
-
-Zkontroluj **Adresu mimo domácí síť (Tailscale/VPN)** v [Nastavení](Nastaveni#stahování-vpn-a-oznámení) — bez ní HA neví, na jaké adrese je stažený soubor dosažitelný zvenku, a odkaz povede na lokální adresu, která mimo síť neodpoví.
-
-## Přehrání v Kodi nic nedělá
-
-- Ověř, že vybraná entita v **Výchozí přehrávač (Kodi)** odpovídá zařízení, na kterém běží [Kodi doplněk Nokturno](https://github.com/matata86/plugin.video.nokturno) — integrace hraje přes `plugin://plugin.video.nokturno/…`, takže doplněk tam musí být nainstalovaný.
-- Zkontroluj, že Kodi entita v HA je dostupná (ne "unavailable") — typicky vyžaduje zapnuté ovládání přes web server/JSON-RPC v Kodi nastavení sítě.
-- Pokud sám přenos vypadá spuštěný, ale v Kodi se nic neděje nebo spadne, jde spíš o problém na straně Kodi doplňku než HA integrace — na tom zařízení pošli **Nastavení Nokturna v Kodi → Pokročilé → Odeslat log Kodi** (viz [Potřebuju poslat podklady k chybě](#potřebuju-poslat-podklady-k-chybě) níže).
-
-## Synchronizace s Kodi nefunguje
-
-`sync_key` musí být **stejný** na obou stranách — v HA integraci (Nastavení) i v Kodi doplňku (Nastavení → Synchronizace, kde se navíc zadává i adresa HA). Zkontroluj v Kodi, že je synchronizace zapnutá přepínačem, ne jen vyplněná.
-
-Přes skupinu na dashboardu (Kodi mimo domácí síť) musí být v poli *Kód skupiny* týž kód `NKT-XXXX-XXXX-XXXX-XXXX`, který ukázalo první Kodi po *Založit skupinu*. Prázdné pole = Home Assistant do skupiny nevstupuje.
+Problémy se zdroji (chybějící jazyk zvuku, nabídnutý jiný titul, anglické popisy) platí stejně jako v Kodi — viz [Řešení problémů v Kodi](https://github.com/matata86/plugin.video.nokturno/wiki/Reseni-problemu). Stav zdrojů ukazuje senzor [Stav zdrojů](Sluzby-a-senzory#stav-zdrojů).
 
 ## Integrace hlásí „vyžaduje opravu"
 
-WebShare odmítl přihlášení (změněné heslo, zablokovaný účet). V **Nastavení → Zařízení a služby → Nokturno** klikni na **Opravit** a zadej e-mail a heslo znovu — heslo se před uložením ověří a integrace se sama znovu načte. Výpadek sítě nebo WebShare tenhle stav nespouští, jen skutečné odmítnutí přihlášení.
+WebShare odmítl přihlášení. Jak ho opravit: [Zdroj hlásí „nesedí jméno nebo heslo“](https://matata86.github.io/nokturno-napoveda/cs/prihlaseni).
 
 ## HACS nenabízí novou verzi
 
-HACS obnovuje data ručně přidaných repozitářů jen jednou za 48 hodin. Vynuť to: HACS → Nokturno → tři tečky → **Update information**, pak **Aktualizovat**, restart HA a úplné zavření a znovuotevření mobilní aplikace.
+Jak aktualizaci vynutit: [Jak zjistit verzi a aktualizovat](https://matata86.github.io/nokturno-napoveda/cs/aktualizace).
+
+## "Pokračovat ve sledování" je prázdné, i když mám rozkoukaný film
+
+Karta si pamatuje poslední známý stav a ukazuje ho, i když Kodi zrovna neběží. Když je prázdné i tak, zkontroluj, že integrace Kodi v Home Assistantu zařízení vidí: entita `media_player.kodi_…` musí existovat a aspoň jednou být dostupná.
+
+## Karta nereaguje na kliknutí / vypadá zaseklá
+
+Zkus službu `nokturno.clear_cache` (*Nástroje pro vývojáře → Akce*). Po aktualizaci integrace obnov stránku úplně (Ctrl+Shift+R), prohlížeč si drží starou verzi karty.
+
+## Notifikace nechodí
+
+- V [Nastavení](Nastaveni#stahování-a-odkazy) musí být v poli **Oznámení o stažení a nových dílech** platná služba `notify.` (třeba `notify.mobile_app_telefon`). Prázdné pole pošle oznámení jen do Home Assistantu, ne do mobilu.
+- Nové díly se kontrolují každých 6 hodin, hlídané tituly jednou denně. Oznámení tedy přijde až při nejbližší kontrole.
+- Hned zkontrolovat jde službou `nokturno.check_series` (nové díly) nebo `nokturno.trakt_watchlist` (hlídané tituly).
+
+## Odkaz do mobilu nefunguje mimo domácí síť
+
+Vyplň **Adresu mimo domácí síť** v [Nastavení](Nastaveni#stahování-a-odkazy). Bez ní odkaz vede na adresu v domácí síti, která mimo ni neodpoví.
+
+## Přehrání v Kodi nic nedělá
+
+- Ve **Výchozích přehrávačích (Kodi)** musí být zařízení, kde je nainstalovaný [doplněk Nokturno pro Kodi](https://github.com/matata86/plugin.video.nokturno). Integrace přehrává přes `plugin://plugin.video.nokturno/…`.
+- Entita Kodi v Home Assistantu musí být dostupná. V Kodi musí být zapnuté ovládání přes webový server (*Nastavení → Služby → Ovládání*).
+- Když se přehrání spustí, ale v Kodi se nic neděje, pošli nám log z Kodi, viz [Potřebuju poslat podklady k chybě](#potřebuju-poslat-podklady-k-chybě).
+
+## Synchronizace s Kodi nefunguje
+
+- **Kodi v domácí síti:** klíč musí být stejný v integraci (*Klíč pro Kodi v domácí síti*) i v Kodi (*Nastavení → Synchronizace*, kde je navíc adresa Home Assistantu). V Kodi musí být synchronizace zapnutá přepínačem a *Středisko synchronizace* musí být *Home Assistant*.
+- **Kodi kdekoli:** v poli *Kód skupiny* musí být tentýž kód `NKT-XXXX-XXXX-XXXX-XXXX`, který ukázalo první Kodi po **Založit skupinu / otevřít připojení**. Prázdné pole znamená, že Home Assistant do skupiny nevstupuje.
 
 ## Stav zdrojů hlásí nespárovaný CZtor
 
-Otevři Nastavení integrace, zapni přepínač CZtor a spáruj zařízení PINem z `cztor.com/activate` (viz [Nastavení](Nastaveni#cztor)). Vypršelý PIN vyžádej znovu.
+V nastavení integrace zapni **Používat CZtor** a spáruj zařízení PINem na `cztor.com/activate`, viz [Nastavení](Nastaveni#cztor). Vypršelý PIN si vyžádej znovu.
 
 ## Notifikace o novém dílu nepřišla, i když seriál vyšel
 
-Kontrola hlásí jen díly, které už vyšly (mají datum vydání) a mají stream. Díl, u kterého TMDB datum ještě nemá, se nehlídá, dokud se neobjeví.
+Kontrola hlásí jen díly, které už mají datum vydání a stream. Díl bez data vydání se nehlídá, dokud se datum neobjeví.
 
 ## Senzory se jmenují jinak než v návodu
 
-Od verze 4.0 se názvy senzorů překládají podle jazyka Home Assistantu. Instalace z dřívějška si původní `entity_id` ponechají (`sensor.nokturno_stahovani`, `sensor.nokturno_nove_dily`, `sensor.nokturno_k_zhlednuti`); nová instalace v angličtině dostane třeba `sensor.nokturno_downloads`. Karta si senzor stahování najde sama, v automatizacích a vlastních kartách použij skutečné `entity_id` z *Nastavení → Entity*.
+Názvy senzorů se překládají podle jazyka Home Assistantu. Starší instalace si ponechávají původní `entity_id` (třeba `sensor.nokturno_k_zhlednuti`). Skutečné `entity_id` najdeš v *Nastavení → Zařízení a služby → Entity*, viz [Služby a senzory](Sluzby-a-senzory).
 
 ## Potřebuju poslat podklady k chybě
 
-U integrace **⋮ → Stáhnout diagnostiku**. Hesla, účty i klíče (WebShare, Streamuj, Sledujteto, FastShare, Trakt, Prowlarr, qBittorrent, úložiště, klíč pro synchronizaci) se do souboru nedostanou.
-
-Jde-li o problém při přehrávání v Kodi (ne v samotné integraci), přidej k tomu i log z Kodi:
-[Nastavení doplňku v Kodi → Pokročilé → Odeslat log Kodi](https://github.com/matata86/plugin.video.nokturno/wiki/Reseni-problemu#nic-z-tohohle-nepomohlo--jak-nahlásit-chybu)
-pošle po potvrzení posledních ~500 KB `kodi.log` na server.
+U integrace **⋮ → Stáhnout diagnostiku**. Hesla, účty a klíče se do souboru nedostanou. Jde-li o přehrávání v Kodi, pošli i log z Kodi: [Jak poslat log](https://matata86.github.io/nokturno-napoveda/cs/poslat-log).
 
 ## Nic z tohohle nepomohlo
 
-Nahlas to na [Issues](https://github.com/matata86/nokturno-ha/issues) — napiš verzi integrace (HACS → Nokturno), co je zapnuté za zdroje a přesně co se stalo.
+Kam napsat: [Kde hledat pomoc](https://matata86.github.io/nokturno-napoveda/cs/kde-hledat-pomoc).

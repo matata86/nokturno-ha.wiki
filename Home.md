@@ -30,6 +30,8 @@ Nokturno je především přehrávač a správce **vlastního úložiště** —
 
 ## Pomoc
 
+Návody k nejčastějším problémům jsou v **[nápovědě Nokturna](https://matata86.github.io/nokturno-napoveda/)**. Když nepomůže, zeptej se:
+
 1. **[Facebooková skupina Nokturno](https://www.facebook.com/groups/nokturno)** — první místo, kde se ptát. Odpovídáme tam my i ostatní uživatelé.
 2. [GitHub Issues](https://github.com/matata86/nokturno-ha/issues) — jen pro chyby v kódu integrace, ne pro dotazy k nastavení.
 

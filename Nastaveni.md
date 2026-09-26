@@ -76,7 +76,7 @@ Nepovinné. Torrenty se nabízejí jen na vyžádání (tlačítko **Hledat torr
 Sdílení zhlédnutých titulů, rozkoukanosti, Mého seznamu, historie hledání a Hlídaných s doplňkem pro Kodi. Obě cesty jdou používat současně:
 
 - **Klíč pro Kodi v domácí síti** — Kodi v domácí síti se připojí přímo k Home Assistantu. Klíč zadáš v Kodi v *Nastavení → Synchronizace* (středisko Home Assistant). Klíč dává přístup ke zhlédnutým titulům, patří jen tvým zařízením.
-- **Kód skupiny (pro Kodi mimo domácí síť)** — kód `NKT-XXXX-XXXX-XXXX-XXXX` z prvního Kodi (*Nastavení → Synchronizace → Založit skupinu*). Home Assistant se stane dalším členem skupiny a přebírá změny i od Kodi mimo domácí síť. Prázdné = do skupiny nevstupuje.
+- **Kód skupiny (pro Kodi mimo domácí síť)** — kód `NKT-XXXX-XXXX-XXXX-XXXX` z prvního Kodi (*Nastavení → Synchronizace → Založit skupinu / otevřít připojení*). Home Assistant se stane dalším členem skupiny a přebírá změny i od Kodi mimo domácí síť. Prázdné = do skupiny nevstupuje.
 - **Synchronizovat zhlédnuto a rozkoukanost**, **Synchronizovat Můj seznam**, **Synchronizovat historii hledání**, **Synchronizovat Hlídané** — každý okruh jde vypnout zvlášť. Vypnutý se neodesílá ani nepřijímá. S hlídanými stačí kontrolu udělat na jednom zařízení.
 
 Data ve skupině jsou zašifrovaná klíčem odvozeným z kódu, server do nich nevidí. Podrobně ve [wiki doplňku pro Kodi → Synchronizace a přenos](https://github.com/matata86/plugin.video.nokturno/wiki/Synchronizace).
