@@ -31,11 +31,11 @@ Otevřením titulu se načtou streamy:
 
 ### Přehrát
 
-Titul se pustí v Kodi přes doplněk Nokturno, takže si Kodi vede rozkoukanost. Když máš v [Nastavení](Nastaveni#přehrávání) víc přehrávačů, karta se podle volby **Přehrávání při více přehrávačích** buď zeptá, kde přehrát, nebo pustí na prvním v seznamu a výběr nabídne na dlouhý stisk tlačítka Přehrát. Přehraje se vždy přesně ten stream, na který jsi klepl.
+Titul se pustí v Kodi přes doplněk Nokturno, takže si Kodi vede rozkoukanost. Když máš v [Nastavení](Nastaveni#přehrávání) víc přehrávačů, karta se podle volby **Přehrávání při více přehrávačích** buď zeptá, kde přehrát, nebo pustí na prvním v seznamu a výběr nabídne na dlouhý stisk tlačítka Přehrát. Přehraje se vždy přesně ten stream, na který klepneš.
 
 ### Když automatické hledání nestačí
 
-Dole v seznamu streamů je tlačítko **Zkusit fulltext na …** (vyjmenuje zapnuté fulltextové zdroje — WebShare, HellSpy, Sledujteto, FastShare). Spustí uvolněnější hledání, které najde i soubory s neobvyklým názvem. Takové výsledky mají u sebe otazník — jde o neověřenou shodu, jestli soubor k titulu patří, posuď podle názvu sám.
+Dole v seznamu streamů je tlačítko **Zkusit fulltext na …** (vyjmenuje zapnuté fulltextové zdroje — WebShare, HellSpy, Sledujteto, FastShare). Spustí uvolněnější hledání, které najde i soubory s neobvyklým názvem. Takové výsledky mají u sebe otazník — jde o neověřenou shodu, jestli soubor k titulu patří, posuď podle názvu.
 
 Máš-li nastavený Prowlarr a qBittorrent, je tam i **Hledat torrenty**. Torrent se stáhne přes qBittorrent a přehrát jde, až se stáhne.
 

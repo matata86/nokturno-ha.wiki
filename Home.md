@@ -26,7 +26,7 @@ Integrace sdílí zdroje i logiku s [doplňkem Nokturno pro Kodi](https://github
 
 ## Právní upozornění
 
-Nokturno je především přehrávač a správce **vlastního úložiště** — obsahu, který si sám nahraješ a zpřístupníš (např. přes WebDAV). Vyhledávače třetích stran (WebShare, Sosáč, HellSpy, Sledujteto, FastShare, Přehraj.to, CZtor, Luna) jsou jen volitelná doplňková služba — integrace sama žádný obsah nehostuje. Plný text se ukáže v prvním kroku přidání integrace (souhlas je povinný) a je na <https://nokturno.stream/terms>.
+Nokturno je především přehrávač a správce **vlastního úložiště** — obsahu, který si nahraješ a zpřístupníš (např. přes WebDAV). Vyhledávače třetích stran (WebShare, Sosáč, HellSpy, Sledujteto, FastShare, Přehraj.to, CZtor, Luna) jsou jen volitelná doplňková služba — integrace sama žádný obsah nehostuje. Plný text se ukáže v prvním kroku přidání integrace (souhlas je povinný) a je na <https://nokturno.stream/terms>.
 
 ## Pomoc
 
