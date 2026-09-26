@@ -6,6 +6,8 @@ Formulář má sedm sbalitelných sekcí, popsaných níž v tomto pořadí. Co 
 
 ## Přehrávání
 
+![Sekce Přehrávání ve formuláři integrace](images/ha-nastaveni-prehravani.jpg)
+
 - **Výchozí přehrávače (Kodi)** — přehrávače (`media_player`), ze kterých karta nabízí výběr. Jde vybrat víc. Volání služby `nokturno.play` bez zadané entity spustí přehrávání na všech.
 - **Přehrávání při více přehrávačích** — platí, jen když je vybraný víc než jeden přehrávač:
   - *Zeptat se, kde přehrát* — po klepnutí na Přehrát se ukáže okno s výběrem přehrávače.
@@ -72,6 +74,8 @@ Nepovinné. Torrenty se nabízejí jen na vyžádání (tlačítko **Hledat torr
 - **Oznámení o stažení a nových dílech** — služba oznámení, např. `notify.mobile_app_telefon`. Prázdné = oznámení zůstanou jen v Home Assistantu.
 
 ## Synchronizace s Kodi
+
+![Sekce Synchronizace s Kodi](images/ha-nastaveni-synchronizace.jpg)
 
 Sdílení zhlédnutých titulů, rozkoukanosti, Mého seznamu, historie hledání a Hlídaných s doplňkem pro Kodi. Obě cesty jdou používat současně:
 

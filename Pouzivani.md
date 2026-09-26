@@ -12,6 +12,8 @@ Nahoře je vyhledávací pole s tlačítkem **Hledat** — jedno hledání pro f
   - **Hlídané seriály** — seriály, u kterých se hlídají nové díly. Nový díl je zvýrazněný.
 - **Stažené** — probíhající i hotová stahování do Home Assistantu. Počet běžících je vidět přímo na záložce.
 
+![Karta, záložka Domů](images/ha-karta-domu.jpg) ![Karta, záložka Knihovna](images/ha-karta-knihovna.jpg)
+
 ## Hledání a detail titulu
 
 Po zadání dotazu a klepnutí na **Hledat** se ukáže mřížka plakátů. Když hledání najde filmy i seriály, přepínač nabídne obě skupiny zvlášť.
