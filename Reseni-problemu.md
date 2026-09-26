@@ -2,7 +2,7 @@
 
 Návody k nejčastějším problémům jsou v **[nápovědě Nokturna](https://matata86.github.io/nokturno-napoveda/)**. Tady najdeš odkaz ke každému problému. Když nic nepomůže, napiš do [facebookové skupiny Nokturno](https://www.facebook.com/groups/nokturno).
 
-Problémy se zdroji (chybějící jazyk zvuku, nabídnutý jiný titul, anglické popisy) platí stejně jako v Kodi — viz [Řešení problémů v Kodi](https://github.com/matata86/plugin.video.nokturno/wiki/Reseni-problemu). Stav zdrojů ukazuje senzor [Stav zdrojů](Sluzby-a-senzory#stav-zdrojů).
+Problémy se zdroji (chybějící jazyk zvuku, nabídnutý jiný titul, anglické popisy) platí stejně jako v Kodi – viz [Řešení problémů v Kodi](https://github.com/matata86/plugin.video.nokturno/wiki/Reseni-problemu). Stav zdrojů ukazuje senzor [Stav zdrojů](Sluzby-a-senzory#stav-zdrojů).
 
 ## Integrace hlásí „vyžaduje opravu"
 

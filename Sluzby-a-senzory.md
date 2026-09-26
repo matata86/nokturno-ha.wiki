@@ -7,8 +7,8 @@ Integrace vytváří čtyři senzory a řadu služeb, na které jde navázat aut
 | Senzor | Hodnota | Hlavní atributy |
 |---|---|---|
 | **Stahování** | počet běžících a čekajících stahování | seznam stahování s průběhem, historie hledání, nastavené přehrávače |
-| **Nové díly** | počet hlídaných seriálů s novým dílem | `series` — hlídané seriály, poslední dostupný a nový díl |
-| **Hlídané** | počet hlídaných titulů, které už mají stream | `items` — hlídané tituly a jejich stav, `favourites` — Můj seznam |
+| **Nové díly** | počet hlídaných seriálů s novým dílem | `series` – hlídané seriály, poslední dostupný a nový díl |
+| **Hlídané** | počet hlídaných titulů, které už mají stream | `items` – hlídané tituly a jejich stav, `favourites` – Můj seznam |
 | **Stav zdrojů** | počet zdrojů, které potřebují zásah (`0` = vše v pořádku) | `sources`, `problems` |
 
 ### Stav zdrojů
@@ -19,7 +19,7 @@ Senzor hlásí, které zdroje potřebují zásah: vypršelé předplatné WebSha
 - Atribut `sources` má u každého zapnutého zdroje úroveň (`ok` / `warn` / `fail`), kód příčiny a podrobnosti; `problems` je seznam zdrojů s problémem.
 - Senzor se neptá po síti, čte uložený stav. Ten se obnovuje každých 6 hodin.
 
-Příklad automatizace — oznámení, když některý zdroj přestane fungovat:
+Příklad automatizace – oznámení, když některý zdroj přestane fungovat:
 
 ```yaml
 automation:
