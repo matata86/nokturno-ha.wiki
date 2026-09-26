@@ -24,16 +24,16 @@ Prázdné pole = zdroj se nepoužívá. Hesla zůstávají v Home Assistantu a o
 
 | Pole | K čemu |
 |---|---|
-| **WebShare — e-mail**, **heslo (nebo uložený hash)** | Přihlášení k WebShare. Heslo může být obyčejné, nebo 40znakový salted hash. Konec předplatného integrace pozná sama a ukáže ho senzor Stav zdrojů. |
-| **Streamuj.tv — uživatel (pro Sosáč)**, **heslo** | Bez účtu Streamuj.tv Sosáč tituly najde, ale nepřehraje. |
-| **Sledujteto — e-mail**, **heslo** | Hledá se s každým účtem, přehrát jde jen s Premium. |
-| **FastShare / Sdilej.cz — uživatel**, **heslo** | Hledá se i bez účtu, přehrání jde z kreditu nebo s neomezeným tarifem. Mimo Kodi (mobil, jiný přehrávač, stažení) jde soubor přes Home Assistant, protože potřebuje přihlášení. |
-| **FastShare — účet z** | *FastShare.cz* nebo *Sdilej.cz*. Oba weby mají stejné soubory, účty jsou oddělené — vyber ten, kde máš účet a kredit. |
+| **WebShare – e-mail**, **heslo (nebo uložený hash)** | Přihlášení k WebShare. Heslo může být obyčejné, nebo 40znakový salted hash. Konec předplatného integrace pozná sama a ukáže ho senzor Stav zdrojů. |
+| **Streamuj.tv – uživatel (pro Sosáč)**, **heslo** | Bez účtu Streamuj.tv Sosáč tituly najde, ale nepřehraje. |
+| **Sledujteto – e-mail**, **heslo** | Hledá se s každým účtem, přehrát jde jen s Premium. |
+| **FastShare / Sdilej.cz – uživatel**, **heslo** | Hledá se i bez účtu, přehrání jde z kreditu nebo s neomezeným tarifem. Mimo Kodi (mobil, jiný přehrávač, stažení) jde soubor přes Home Assistant, protože potřebuje přihlášení. |
+| **FastShare – účet z** | *FastShare.cz* nebo *Sdilej.cz*. Oba weby mají stejné soubory, účty jsou oddělené — vyber ten, kde máš účet a kredit. |
 | **Používat HellSpy** | HellSpy účet nepotřebuje. Když odmítne dotazy (HTTP 429), integrace ho 10 minut vynechá. HTTP 429 u HellSpy obvykle znamená, že odmítá celou síť (VPN, mobilní data). |
 | **Používat Přehraj.to** | Zapnuté ve výchozím stavu, funguje i bez účtu (první strana výsledků, překódovaný soubor v 1080p). |
-| **Přehraj.to — e-mail**, **heslo (nepovinné)** | S Premium přibude stránkování a původní soubor včetně 4K. Přehraj.to počítá každé přihlášení jako zařízení, proto se integrace přihlašuje jen jednou za pár hodin. |
+| **Přehraj.to – e-mail**, **heslo (nepovinné)** | S Premium přibude stránkování a původní soubor včetně 4K. Přehraj.to počítá každé přihlášení jako zařízení, proto se integrace přihlašuje jen jednou za pár hodin. |
 | **Používat CZtor** | Placený katalog cztor.com. Zapnutí otevře krok s PINem, viz [CZtor](#cztor). |
-| **Luna — adresa serveru**, **token (nebo celá instalační URL)** | Adresa serveru Luny (`http://IP:7126`) a token ze stránky `/setup` Luny. Stačí vložit celou instalační adresu, token se z ní načte. Luna může běžet jako doplněk tohoto Home Assistantu, ale i na počítači, NAS nebo přímo na Android TV boxu; vždy potřebuje WebShare VIP. Postup je ve [wiki doplňku pro Kodi](https://github.com/matata86/plugin.video.nokturno/wiki/Nastaveni-Luny). |
+| **Luna – adresa serveru**, **token (nebo celá instalační URL)** | Adresa serveru Luny (`http://IP:7126`) a token ze stránky `/setup` Luny. Stačí vložit celou instalační adresu, token se z ní načte. Luna může běžet jako doplněk tohoto Home Assistantu, ale i na počítači, NAS nebo přímo na Android TV boxu; vždy potřebuje WebShare VIP. Postup je ve [wiki doplňku pro Kodi](https://github.com/matata86/plugin.video.nokturno/wiki/Nastaveni-Luny). |
 | **Upozornit N dní před koncem předplatného WebShare (0 = vypnuto)** | Kdy přijde upozornění na konec VIP. |
 
 Bez jediného zdroje katalog a hledání fungují dál (přes veřejné databáze filmů, s klíčem TMDB i česky). K přehrání je potřeba vlastní úložiště nebo aspoň jeden zdroj.
@@ -54,9 +54,9 @@ Sekce **Vlastní úložiště (WebDAV)** — až tři složky s vlastními soubo
 
 | Pole | K čemu |
 |---|---|
-| **Úložiště N — adresa složky (WebDAV)** | např. `https://nas.example.cz:5006/video/` nebo `https://cloud.example.cz/remote.php/dav/files/jmeno/Video/`. Prázdné = úložiště vypnuté. |
-| **Úložiště N — uživatel**, **heslo** | přihlášení k úložišti (HTTP Basic); bez hesla nech prázdné |
-| **Úložiště N — název u streamů** | např. `NAS` — ukáže se v kartě na zeleném štítku u streamu |
+| **Úložiště N – adresa složky (WebDAV)** | např. `https://nas.example.cz:5006/video/` nebo `https://cloud.example.cz/remote.php/dav/files/jmeno/Video/`. Prázdné = úložiště vypnuté. |
+| **Úložiště N – uživatel**, **heslo** | přihlášení k úložišti (HTTP Basic); bez hesla nech prázdné |
+| **Úložiště N – název u streamů** | např. `NAS` — ukáže se v kartě na zeleném štítku u streamu |
 
 Úložiště musí být dosažitelné **z Home Assistantu** — Home Assistant soubory prochází a přehrávačům je předává. Jak soubory pojmenovat, aby se přiřadily k titulům (rok u filmu, `S01E02` u dílu), je ve [wiki doplňku pro Kodi → Vlastní úložiště](https://github.com/matata86/plugin.video.nokturno/wiki/Vlastni-uloziste) a platí i tady.
 
@@ -64,13 +64,13 @@ Sekce **Vlastní úložiště (WebDAV)** — až tři složky s vlastními soubo
 
 Nepovinné. Torrenty se nabízejí jen na vyžádání (tlačítko **Hledat torrenty** v detailu titulu), když streamy nestačí.
 
-- **Prowlarr — adresa (hledání torrentů)**, **API klíč** — Prowlarr sdružuje torrentové indexery. Bez něj se torrenty nevyhledávají.
-- **qBittorrent — adresa** (včetně portu, výchozí 8080), **jméno** (jen když webové rozhraní vyžaduje přihlášení), **heslo** — kam se torrenty posílají ke stažení.
+- **Prowlarr – adresa (hledání torrentů)**, **API klíč** — Prowlarr sdružuje torrentové indexery. Bez něj se torrenty nevyhledávají.
+- **qBittorrent – adresa** (včetně portu, výchozí 8080), **jméno** (jen když webové rozhraní vyžaduje přihlášení), **heslo** — kam se torrenty posílají ke stažení.
 
 ## Stahování a odkazy
 
 - **Složka pro stahování** — složka na disku Home Assistantu, např. `/media/nokturno`. Musí existovat a být zapisovatelná. Přerušené stahování (restart, výpadek) naváže tam, kde skončilo; zdroj, který přestane posílat data, se po 2 minutách ticha vzdá a stahování jde zkusit znovu.
-- **Adresa mimo domácí síť (Tailscale/VPN) — pro odkazy do mobilu** — adresa, na které je Home Assistant dostupný zvenku (VPN, reverzní proxy, Nabu Casa). Použije se v odkazech poslaných do mobilu.
+- **Adresa mimo domácí síť (Tailscale/VPN) – pro odkazy do mobilu** — adresa, na které je Home Assistant dostupný zvenku (VPN, reverzní proxy, Nabu Casa). Použije se v odkazech poslaných do mobilu.
 - **Oznámení o stažení a nových dílech** — služba oznámení, např. `notify.mobile_app_telefon`. Prázdné = oznámení zůstanou jen v Home Assistantu.
 
 ## Synchronizace s Kodi
@@ -87,8 +87,8 @@ Data ve skupině jsou zašifrovaná klíčem odvozeným z kódu, server do nich 
 
 ## Ostatní
 
-- **TMDB — API klíč** (nepovinné) — vlastní klíč zdarma z themoviedb.org. S ním jsou názvy a popisy česky i bez Luny a má přednost i před ní. Návod na založení je ve [wiki doplňku pro Kodi](https://github.com/matata86/plugin.video.nokturno/wiki/Zdroje-a-ucty#tmdb-api).
-- **Trakt.tv — vlastní Client ID**, **Client Secret** (nepovinné) — nech prázdné, použije se aplikace Nokturna. Propojení pak spustíš službou `nokturno.trakt_auth`: kód přijde do oznámení a zadáš ho na `trakt.tv/activate`. Jde to i s free účtem.
+- **TMDB – API klíč** (nepovinné) — vlastní klíč zdarma z themoviedb.org. S ním jsou názvy a popisy česky i bez Luny a má přednost i před ní. Návod na založení je ve [wiki doplňku pro Kodi](https://github.com/matata86/plugin.video.nokturno/wiki/Zdroje-a-ucty#tmdb-api).
+- **Trakt.tv – vlastní Client ID**, **Client Secret** (nepovinné) — nech prázdné, použije se aplikace Nokturna. Propojení pak spustíš službou `nokturno.trakt_auth`: kód přijde do oznámení a zadáš ho na `trakt.tv/activate`. Jde to i s free účtem.
 - **Posílat anonymní statistiky** — náhodné id, verze a přehrané tituly, bez účtů, adres a obsahu. Vypnuté posílá jen id a verzi.
 
 Pokračuj na [Používání](Pouzivani).

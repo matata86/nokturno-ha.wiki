@@ -6,7 +6,7 @@ Nahoře je vyhledávací pole s tlačítkem **Hledat** — jedno hledání pro f
 
 - **Domů**
   - **Pokračovat ve sledování** — rozkoukané filmy a seriály ze všech Kodi. Karta si pamatuje poslední známý stav, takže nezůstane prázdná, když zrovna žádné Kodi neběží.
-  - **Hlídané** — hlídané tituly a díly se stavem (lze pustit, jen torrent, hlídám, zatím bez streamu), viz [Hlídané](#hlídané) níž.
+  - **Hlídané** — hlídané tituly a díly se stavem (lze pustit, jen torrent, hlídá se, zatím bez streamu), viz [Hlídané](#hlídané) níž.
 - **Knihovna**
   - **Můj seznam** — uložené tituly, sdílené s Kodi.
   - **Hlídané seriály** — seriály, u kterých se hlídají nové díly. Nový díl je zvýrazněný.

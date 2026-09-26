@@ -13,7 +13,7 @@
 
 1. **Právní upozornění** — první krok. Bez souhlasu integraci přidat nejde.
 2. **Formulář** — rozdělený do sbalitelných sekcí (Přehrávání, Zdroje a účty, Vlastní úložiště, Torrenty, Stahování a odkazy, Synchronizace s Kodi, Ostatní). Vyplň, co máš, klidně i nic — katalog a hledání fungují i bez jediného zdroje. Jednotlivá pole popisuje [Nastavení](Nastaveni).
-3. **CZtor — spárování** — jen když zapneš CZtor, viz [Nastavení](Nastaveni#cztor).
+3. **CZtor – spárování** — jen když zapneš CZtor, viz [Nastavení](Nastaveni#cztor).
 
 Po dokončení integrace zaregistruje kartu `custom:nokturno-card` do zdrojů Lovelace sama (když dashboard běží v režimu UI, ne v YAML).
 
