@@ -20,9 +20,9 @@ Po zadání dotazu a klepnutí na **Hledat** se ukáže mřížka plakátů. Kdy
 
 ![Výsledky hledání](images/karta-vysledky.png)
 
-Otevřením titulu se načtou streamy:
+Otevřením filmu se načtou streamy, u seriálu nejdřív seznam dílů:
 
-![Detail titulu se streamy](images/karta-detail-streamy.png)
+![Detail filmu se streamy, nahoře soubor z vlastního úložiště](images/ha-karta-streamy.jpg) ![Detail seriálu s výběrem série a dílů](images/ha-karta-epizody.jpg)
 
 - Nahoře plakát, pozadí a popis. V hlavičce jsou tlačítka **Přidat do Hlídaných** (zvonek), **Přidat do Mého seznamu** (záložka), u rozkoukaného titulu **Odebrat z Pokračovat ve sledování** a u titulu se streamy v nechtěné kvalitě **vlaječka Kontrolovat dál**.
 - U seriálu se nejdřív vybírá díl; v hlavičce seznamu dílů je **Hlídat nové díly** (oko).
