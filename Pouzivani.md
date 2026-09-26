@@ -2,82 +2,79 @@
 
 ## Karta na dashboardu
 
-![Karta Nokturno](images/karta-hlavni.png)
+Nahoře je vyhledávací pole s tlačítkem **Hledat** — jedno hledání pro filmy i seriály ve všech nastavených zdrojích. Pod ním jsou poslední dotazy (klepnutím se hledání zopakuje, křížkem se historie smaže) a tři záložky:
 
-Karta má záložky **Domů**, **Knihovna** a **Stažené**. Na úvodní obrazovce shora dolů:
+- **Domů**
+  - **Pokračovat ve sledování** — rozkoukané filmy a seriály ze všech Kodi. Karta si pamatuje poslední známý stav, takže nezůstane prázdná, když zrovna žádné Kodi neběží.
+  - **Hlídané** — hlídané tituly a díly se stavem (lze pustit, jen torrent, hlídám, zatím bez streamu), viz [Hlídané](#hlídané) níž.
+- **Knihovna**
+  - **Můj seznam** — uložené tituly, sdílené s Kodi.
+  - **Sledované seriály** — seriály, u kterých se hlídají nové díly. Nový díl je zvýrazněný.
+- **Stažené** — probíhající i hotová stahování do Home Assistantu. Počet běžících je vidět přímo na záložce.
 
-- **Vyhledávací pole** s tlačítkem **Hledat** — jedno hledání pro filmy i seriály napříč všemi nastavenými zdroji.
-- **Historie posledních 10 hledání** (chipy pod polem) — klepnutím se hledání spustí znovu, křížkem se historie smaže.
-- **Pokračovat ve sledování** — rozkoukané filmy a rozkoukané seriály (dlaždice s plakátem). Zůstává vidět i chvíli po vypnutí obou Kodi — poslední známý stav se cachuje, takže karta nezůstane prázdná jen proto, že zrovna žádné Kodi neodpovědělo.
-- **Můj seznam** (od 5.2.5) — oblíbené tituly sdílené s Kodi; přidáš ho tlačítkem v hlavičce detailu, u položky v **Hlídané** jde titul jedním klepnutím přesunout do Mého seznamu (přestane se hlídat).
-- **Hlídané** (dříve „K zhlédnutí“) — vlastní seznam ("chci vidět") i propojený Trakt.tv watchlist. Titul, který zatím nikde není (**"zatím ne"**), se automaticky hlídá na pozadí — jakmile se objeví první stream, nebo později přibude další zdroj, přijde notifikace.
-- **Sledované seriály** — seriály, u kterých je zapnuté sledování nových dílů; ikonky vpravo přepínají sledování a otevírají poslední díl.
-- **Stažené** — soubory stažené do Home Assistantu, s tlačítky přehrát / poslat do mobilu / smazat.
+## Hledání a detail titulu
 
-## Hledání a výsledky
-
-Po zadání dotazu a klepnutí na **Hledat** (tlačítko během hledání ukazuje procenta postupu) se zobrazí mřížka plakátů:
+Po zadání dotazu a klepnutí na **Hledat** se ukáže mřížka plakátů. Když hledání najde filmy i seriály, přepínač nabídne obě skupiny zvlášť.
 
 ![Výsledky hledání](images/karta-vysledky.png)
 
-Pokud dotaz najde jak filmy, tak seriály, nabídnou se přepínačem obě kategorie zvlášť. Otevřením titulu (poster ukáže procenta při načítání streamů) se přejde na detail:
+Otevřením titulu se načtou streamy:
 
 ![Detail titulu se streamy](images/karta-detail-streamy.png)
 
-- Nahoře plakát/pozadí titulu a popis.
-- Ikona záložky vpravo nahoře přidá/odebere titul ze seznamu **K zhlédnutí**.
-- **Hledat torrenty** — tlačítko pro dohledání přes Prowlarr, jen na vyžádání (viz [Nastavení](Nastaveni#torrenty-prowlarr-qbittorrent)).
-- Ikona zeměkoule u streamu = hraje i mimo domácí síť.
-- Barevný štítek u každého streamu (HellSpy, WebShare, Sosáč, Luna, Sledujteto, FastShare, Přehraj.to) říká zdroj; u streamu jsou tlačítka **přehrát v Kodi**, **poslat do mobilu**, **stáhnout**, **zkopírovat odkaz**.
+- Nahoře plakát, pozadí a popis. V hlavičce jsou tlačítka **Přidat mezi hlídané** (zvonek), **Přidat do Mého seznamu** (záložka), u rozkoukaného titulu **Odebrat z Pokračovat ve sledování** a u titulu se streamy v nechtěné kvalitě **vlaječka Kontrolovat dál**.
+- U seriálu se nejdřív vybírá díl; v hlavičce seznamu dílů je **Sledovat nové díly** (oko).
+- Barevný štítek u streamu říká, odkud stream je. Ikona zeměkoule = stream hraje i mimo domácí síť.
+- U každého streamu jsou tlačítka **Přehrát**, **Poslat do mobilu**, **Stáhnout** a **Zkopírovat odkaz**.
+
+### Přehrát
+
+Titul se pustí v Kodi přes doplněk Nokturno, takže si Kodi vede rozkoukanost. Když máš v [Nastavení](Nastaveni#přehrávání) víc přehrávačů, karta se podle volby **Play s více přehrávači** buď zeptá, kde přehrát, nebo pustí na prvním v seznamu a výběr nabídne na dlouhý stisk tlačítka Přehrát. Přehraje se vždy přesně ten stream, na který jsi klepl.
 
 ### Když automatické hledání nestačí
 
-Dole v seznamu streamů (ať už je prázdný, nebo něco najde) je tlačítko **Zkusit fulltext na WebShare, HellSpy, Sledujteto a FastShare**:
+Dole v seznamu streamů je tlačítko **Zkusit fulltext na …** (vyjmenuje zapnuté fulltextové zdroje — WebShare, HellSpy, Sledujteto, FastShare). Spustí uvolněnější hledání, které najde i soubory s neobvyklým názvem. Takové výsledky mají u sebe otazník — jde o neověřenou shodu, jestli soubor k titulu patří, posuď podle názvu sám.
 
-![Tlačítko Zkusit fulltext](images/karta-streamy-fulltext.png)
-
-Spustí uvolněnější hledání, které najde i soubory s neobvyklým názvem, jaké běžný přísný filtr odmítne jako "podobný, ale jiný titul". Takové výsledky mají u sebe ikonku otazníku — jde o neověřenou shodu, posouzení názvu souboru nech na sobě (viz [Řešení problémů](Reseni-problemu)).
+Máš-li nastavený Prowlarr a qBittorrent, je tam i **Hledat torrenty**. Torrent se stáhne přes qBittorrent a přehrát jde, až se stáhne.
 
 ## Soubory z vlastního úložiště
 
 Když máš v [Nastavení](Nastaveni#vlastní-úložiště) vyplněné úložiště, soubory, které k titulu patří, jsou v detailu **mezi streamy vždy první**, se **zeleným štítkem** s názvem úložiště. Dál se s nimi pracuje stejně jako s ostatními streamy:
 
-- **Přehrát v Kodi** — Kodi dostane přímý odkaz na soubor i s heslem k úložišti (v hlavičce). Doplněk v Kodi úložiště nastavené mít nemusí.
-- **Přehrát na jiném přehrávači** (TV, Chromecast, prohlížeč), **Poslat do mobilu** a **Kopírovat odkaz** — soubor jde přes Home Assistant: přehrávač dostane dočasný podepsaný odkaz na `/api/nokturno/storage/…` (platí 12 h, do mobilu 24 h), HA soubor stáhne z úložiště a pošle dál, přetáčení funguje. Heslo k úložišti z HA neodejde.
-- **Stáhnout** — stáhne soubor z úložiště do složky pro stahování (přes stejný podepsaný odkaz, platí 48 h).
+- **Přehrát v Kodi** — Kodi dostane přímý odkaz na soubor i s přihlášením k úložišti. Doplněk v Kodi úložiště nastavené mít nemusí.
+- **Přehrát na jiném přehrávači** (TV, Chromecast, prohlížeč), **Poslat do mobilu** a **Zkopírovat odkaz** — soubor jde přes Home Assistant a přehrávač dostane dočasný podepsaný odkaz (platí 12 hodin, do mobilu 24 hodin). Přetáčení funguje, heslo k úložišti z Home Assistantu neodejde.
+- **Stáhnout** — stáhne soubor z úložiště do složky pro stahování.
 
-Nový soubor se v úložišti objeví nejpozději do hodiny (dashboard Nokturna ho umí ohlásit hned — viz [wiki Kodi doplňku](https://github.com/matata86/plugin.video.nokturno/wiki/Vlastni-uloziste#kdy-doplněk-uvidí-nový-soubor)).
+Nový soubor se v úložišti objeví nejpozději do hodiny, viz [wiki doplňku pro Kodi](https://github.com/matata86/plugin.video.nokturno/wiki/Vlastni-uloziste#kdy-doplněk-uvidí-nový-soubor).
 
-## Sledované seriály
+## Hlídané
 
-Ikona oka u seriálu zapne/vypne sledování nových dílů. Na pozadí běží kontrola každých 6 hodin — nový díl se ohlásí, až **má i stream** (ne jen že byl odvysílaný). Díl bez data vydání se počítá za neodvysílaný (od 6.2.9), takže se nehledají díly, které se teprve natáčejí. Chybí-li ve zdrojích díly uprostřed sezóny, kontrola zkusí i nejnovější sezónu (od 5.4.1), takže notifikace vždy znamená "jde se rovnou dívat", ne jen "vyšlo".
+Integrace hlídá na pozadí dvě věci a pošle oznámení, až se dá opravdu dívat:
 
-## K zhlédnutí (watchlist)
+- **Sledované seriály** — kontrola každých 6 hodin. Nový díl se ohlásí, až **má stream**, ne jen když byl odvysílaný. Díly bez data vydání se nehlídají (teprve se natáčejí). Když ve zdrojích chybí díly uprostřed sezóny, kontrola zkusí i nejnovější sezónu.
+- **Hlídané tituly** — vlastní seznam a propojený watchlist Trakt.tv. Kontrola jednou denně ohlásí **první nalezený stream** i to, že **přibyl další zdroj** (třeba lepší kvalita nebo další jazyk). Titul, který zatím nikde není, se hlídá, dokud se neobjeví.
 
-Kombinuje vlastní ruční seznam a (je-li propojený) Trakt.tv watchlist. Kontrola dostupnosti běží jednou denně (`nokturno.trakt_watchlist`, dá se spustit i ručně) a hlásí:
+**Kontrolovat dál (vlaječka)** — titul nebo díl má streamy, ale ne takové, jaké chceš (třeba bez českých titulků nebo bez 5.1). Vlaječkou ho označíš a kontrola se ozve, až streamů přibude. U sledovaného seriálu je vlaječka pro poslední dostupný díl přímo v Knihovně; díl se v kartě ukáže jako `Seriál · 2x02`.
 
-- **poprvé nalezený stream** u titulu, který dřív žádný neměl,
-- **přibylo víc zdrojů** u titulu, který streamy už měl — třeba se objevila lepší kvalita nebo další jazyk.
+U položky Hlídaných jde titul jedním klepnutím přesunout do Mého seznamu — pak se přestane hlídat.
+
+S [synchronizací](#synchronizace-s-kodi) se Hlídané sdílí s Kodi: kontrolu stačí udělat na jednom zařízení a Home Assistant ohlásí i díl, který našlo Kodi.
 
 ## Stahování a odkazy do mobilu
 
-Tlačítko stáhnout u streamu stáhne soubor (i s titulky) do složky nastavené v [Nastavení](Nastaveni#stahování-vpn-a-oznámení). Tlačítko "poslat do mobilu" pošle odkaz přes vybranou `notify` službu — mimo domácí síť funguje díky nastavené VPN/Tailscale adrese.
-
-## Stav zdrojů
-
-`sensor.nokturno_stav_zdroju` (od 6.3.2) ukazuje, které zdroje potřebují zásah: vypršelé předplatné WebShare, účet bez VIP, pauza HellSpy po HTTP 429, Luna, která neběží, Sledujteto bez Premium, došlý kredit FastShare, nespárovaný CZtor, pauza Přehraj.to po HTTP 429, nedostupné úložiště. Hodnota je počet takových zdrojů, **0 = vše v pořádku**, takže se na to dá pověsit automatizace jedním porovnáním. V atributech je u každého zdroje úroveň (`ok`/`warn`/`fail`), kód příčiny a čísla. Senzor se neptá po síti, čte uložený stav obnovovaný každých 6 hodin.
-
-## Služby jen pro správce
-
-`nokturno.delete_file` a `nokturno.share_file` (od 6.1.6) smí spustit jen správce Home Assistantu; volání z automatizace nebo skriptu (bez uživatele) projde dál. Přehrání a stažení streamu z karty jede podle adresy streamu, na který jsi klikl, ne podle pořadí — přehraje se vždy vybraný soubor.
+**Stáhnout** u streamu stáhne soubor i s titulky do [složky pro stahování](Nastaveni#stahování-a-odkazy). Hotový soubor je v záložce **Stažené** i v Media Browseru Home Assistantu. **Poslat do mobilu** pošle odkaz přes službu oznámení; mimo domácí síť funguje díky nastavené adrese mimo domácí síť.
 
 ## Synchronizace s Kodi
 
-Zhlédnuto, rozkoukaná pozice (i konkrétní čas), **Můj seznam** a historie hledání se sdílí obousměrně s Kodi doplňkem. Vedou k tomu dvě cesty, které jde používat současně (Nastavení integrace → sekce *Synchronizace s Kodi*):
+Zhlédnuto, rozkoukaná pozice, **Můj seznam**, historie hledání a Hlídané se sdílí obousměrně s doplňkem pro Kodi. Vedou k tomu dvě cesty, obě jdou používat současně (Nastavení integrace → sekce *Synchronizace s Kodi*):
 
-- **Kodi v domácí síti** — přímo přes `sync_key` (Kodi: *Nastavení → Synchronizace → Středisko: Home Assistant*).
-- **Kodi kdekoli** (od 6.6.0) — přes skupinu na dashboardu Nokturna: první Kodi skupinu založí a ukáže kód `NKT-XXXX-XXXX-XXXX-XXXX`, ten zadáš do pole *Kód skupiny*. Home Assistant se stane dalším členem skupiny a přebírá změny i od Kodi mimo domácí síť. Data jsou zašifrovaná a server je nepřečte.
+- **Kodi v domácí síti** — přes klíč (v Kodi: *Nastavení → Synchronizace → Středisko synchronizace: Home Assistant*).
+- **Kodi kdekoli** — přes skupinu Dashboardu Nokturna: první Kodi skupinu založí a ukáže kód `NKT-XXXX-XXXX-XXXX-XXXX`, ten zadáš do pole *Kód skupiny*. Home Assistant se stane dalším členem skupiny. Data jsou zašifrovaná a server je nepřečte.
 
-Co se sdílí, jde vypnout zvlášť (zhlédnuto, Můj seznam, historie). Běží na pozadí, žádná ruční akce není potřeba.
+Každý okruh jde vypnout zvlášť. Běží na pozadí, žádná ruční akce není potřeba. Podrobnosti v [Nastavení](Nastaveni#synchronizace-s-kodi).
 
-Pokračuj na [Řešení problémů](Reseni-problemu), pokud něco nefunguje podle očekávání.
+## Stav zdrojů
+
+Senzor **Stav zdrojů** ukazuje, které zdroje potřebují zásah (vypršelé předplatné, nespárovaný CZtor, Luna, která neběží…). Hodnota `0` = vše v pořádku. Podrobně na stránce [Služby a senzory](Sluzby-a-senzory#stav-zdrojů).
+
+Pokračuj na [Služby a senzory](Sluzby-a-senzory), nebo na [Řešení problémů](Reseni-problemu), pokud něco nefunguje.

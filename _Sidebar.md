@@ -4,6 +4,7 @@
 - [Instalace](Instalace)
 - [Nastavení](Nastaveni)
 - [Používání](Pouzivani)
+- [Služby a senzory](Sluzby-a-senzory)
 - [Řešení problémů](Reseni-problemu)
 
 ---
