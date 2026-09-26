@@ -9,7 +9,7 @@ Nahoře je vyhledávací pole s tlačítkem **Hledat** — jedno hledání pro f
   - **Hlídané** — hlídané tituly a díly se stavem (lze pustit, jen torrent, hlídám, zatím bez streamu), viz [Hlídané](#hlídané) níž.
 - **Knihovna**
   - **Můj seznam** — uložené tituly, sdílené s Kodi.
-  - **Sledované seriály** — seriály, u kterých se hlídají nové díly. Nový díl je zvýrazněný.
+  - **Hlídané seriály** — seriály, u kterých se hlídají nové díly. Nový díl je zvýrazněný.
 - **Stažené** — probíhající i hotová stahování do Home Assistantu. Počet běžících je vidět přímo na záložce.
 
 ## Hledání a detail titulu
@@ -22,14 +22,14 @@ Otevřením titulu se načtou streamy:
 
 ![Detail titulu se streamy](images/karta-detail-streamy.png)
 
-- Nahoře plakát, pozadí a popis. V hlavičce jsou tlačítka **Přidat mezi hlídané** (zvonek), **Přidat do Mého seznamu** (záložka), u rozkoukaného titulu **Odebrat z Pokračovat ve sledování** a u titulu se streamy v nechtěné kvalitě **vlaječka Kontrolovat dál**.
-- U seriálu se nejdřív vybírá díl; v hlavičce seznamu dílů je **Sledovat nové díly** (oko).
+- Nahoře plakát, pozadí a popis. V hlavičce jsou tlačítka **Přidat do Hlídaných** (zvonek), **Přidat do Mého seznamu** (záložka), u rozkoukaného titulu **Odebrat z Pokračovat ve sledování** a u titulu se streamy v nechtěné kvalitě **vlaječka Kontrolovat dál**.
+- U seriálu se nejdřív vybírá díl; v hlavičce seznamu dílů je **Hlídat nové díly** (oko).
 - Barevný štítek u streamu říká, odkud stream je. Ikona zeměkoule = stream hraje i mimo domácí síť.
 - U každého streamu jsou tlačítka **Přehrát**, **Poslat do mobilu**, **Stáhnout** a **Zkopírovat odkaz**.
 
 ### Přehrát
 
-Titul se pustí v Kodi přes doplněk Nokturno, takže si Kodi vede rozkoukanost. Když máš v [Nastavení](Nastaveni#přehrávání) víc přehrávačů, karta se podle volby **Play s více přehrávači** buď zeptá, kde přehrát, nebo pustí na prvním v seznamu a výběr nabídne na dlouhý stisk tlačítka Přehrát. Přehraje se vždy přesně ten stream, na který jsi klepl.
+Titul se pustí v Kodi přes doplněk Nokturno, takže si Kodi vede rozkoukanost. Když máš v [Nastavení](Nastaveni#přehrávání) víc přehrávačů, karta se podle volby **Přehrávání při více přehrávačích** buď zeptá, kde přehrát, nebo pustí na prvním v seznamu a výběr nabídne na dlouhý stisk tlačítka Přehrát. Přehraje se vždy přesně ten stream, na který jsi klepl.
 
 ### Když automatické hledání nestačí
 
@@ -51,10 +51,10 @@ Nový soubor se v úložišti objeví nejpozději do hodiny, viz [wiki doplňku 
 
 Integrace hlídá na pozadí dvě věci a pošle oznámení, až se dá opravdu dívat:
 
-- **Sledované seriály** — kontrola každých 6 hodin. Nový díl se ohlásí, až **má stream**, ne jen když byl odvysílaný. Díly bez data vydání se nehlídají (teprve se natáčejí). Když ve zdrojích chybí díly uprostřed sezóny, kontrola zkusí i nejnovější sezónu.
+- **Hlídané seriály** — kontrola každých 6 hodin. Nový díl se ohlásí, až **má stream**, ne jen když byl odvysílaný. Díly bez data vydání se nehlídají (teprve se natáčejí). Když ve zdrojích chybí díly uprostřed série, kontrola zkusí i nejnovější sérii.
 - **Hlídané tituly** — vlastní seznam a propojený watchlist Trakt.tv. Kontrola jednou denně ohlásí **první nalezený stream** i to, že **přibyl další zdroj** (třeba lepší kvalita nebo další jazyk). Titul, který zatím nikde není, se hlídá, dokud se neobjeví.
 
-**Kontrolovat dál (vlaječka)** — titul nebo díl má streamy, ale ne takové, jaké chceš (třeba bez českých titulků nebo bez 5.1). Vlaječkou ho označíš a kontrola se ozve, až streamů přibude. U sledovaného seriálu je vlaječka pro poslední dostupný díl přímo v Knihovně; díl se v kartě ukáže jako `Seriál · 2x02`.
+**Kontrolovat dál (vlaječka)** — titul nebo díl má streamy, ale ne takové, jaké chceš (třeba bez českých titulků nebo bez 5.1). Vlaječkou ho označíš a kontrola se ozve, až streamů přibude. U hlídaného seriálu je vlaječka pro poslední dostupný díl přímo v Knihovně; díl se v kartě ukáže jako `Seriál · 2x02`.
 
 U položky Hlídaných jde titul jedním klepnutím přesunout do Mého seznamu — pak se přestane hlídat.
 

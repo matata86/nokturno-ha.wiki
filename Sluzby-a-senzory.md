@@ -7,7 +7,7 @@ Integrace vytváří čtyři senzory a řadu služeb, na které jde navázat aut
 | Senzor | Hodnota | Hlavní atributy |
 |---|---|---|
 | **Stahování** | počet běžících a čekajících stahování | seznam stahování s průběhem, historie hledání, nastavené přehrávače |
-| **Nové díly** | počet sledovaných seriálů s novým dílem | `series` — sledované seriály, poslední dostupný a nový díl |
+| **Nové díly** | počet hlídaných seriálů s novým dílem | `series` — hlídané seriály, poslední dostupný a nový díl |
 | **Hlídané** | počet hlídaných titulů, které už mají stream | `items` — hlídané tituly a jejich stav, `favourites` — Můj seznam |
 | **Stav zdrojů** | počet zdrojů, které potřebují zásah (`0` = vše v pořádku) | `sources`, `problems` |
 
@@ -39,8 +39,8 @@ automation:
 
 | Událost | Kdy | Data |
 |---|---|---|
-| `nokturno_new_episode` | nový díl sledovaného seriálu má stream | `id`, `title` (díl), `season`, `episode`, `series_id`, `series_title`, `torrent` |
-| `nokturno_trakt_available` | hlídaný titul má poprvé stream, nebo mu přibyl zdroj | `id`, `title`, `type`, `streams` |
+| `nokturno_new_episode` | nový díl hlídaného seriálu má stream | `id`, `title` (díl), `season`, `episode`, `series_id`, `series_title`, `torrent` |
+| `nokturno_trakt_available` | hlídaný titul má poprvé stream, nebo mu přibyly streamy | `id`, `title`, `type`, `streams` |
 | `nokturno_download_done` | stahování doběhlo | `name`, `path`, `size` |
 
 ## Služby
@@ -76,9 +76,9 @@ Všechny služby najdeš v *Nástroje pro vývojáře → Akce* pod doménou `no
 | Služba | Co dělá |
 |---|---|
 | `nokturno.watch_series` | začne (nebo s `remove` přestane) hlídat nové díly seriálu |
-| `nokturno.check_series` | hned zkontroluje sledované seriály |
+| `nokturno.check_series` | hned zkontroluje hlídané seriály |
 | `nokturno.mark_seen` | zhasne označení nového dílu |
-| `nokturno.want_to_watch` | přidá titul mezi hlídané; bez ID stačí název, s `flag` rovnou s příznakem Kontrolovat dál |
+| `nokturno.want_to_watch` | přidá titul do Hlídaných; bez ID stačí název, s `flag` rovnou s příznakem Kontrolovat dál |
 | `nokturno.trakt_watchlist` | hned zkontroluje hlídané tituly a watchlist Trakt.tv |
 | `nokturno.trakt_flag` | přepne příznak Kontrolovat dál |
 | `nokturno.favourite_toggle`, `nokturno.favourite_add` | přidá nebo odebere titul v Mém seznamu; přesune ho z hlídaných |

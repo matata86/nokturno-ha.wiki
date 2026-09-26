@@ -17,7 +17,7 @@ Integrace a karta **Nokturno** pro Home Assistant. Je to především přehráva
 - **Vlastní úložiště** — až tři WebDAV složky. Soubory, které k titulu patří, jsou mezi streamy první a pustí se v Kodi i na jiném přehrávači. Viz [Nastavení](Nastaveni#vlastní-úložiště) a [Používání](Pouzivani#soubory-z-vlastního-úložiště).
 - **Karta na dashboardu** — hledání, výběr streamu, přehrání, stažení a poslání do mobilu bez dálkového ovladače.
 - **Stahování do Home Assistantu** i s titulky a **odkazy do mobilu**.
-- **Hlídané** — kontrola nových dílů sledovaných seriálů (každých 6 hodin) a dostupnosti hlídaných titulů (jednou denně, i z watchlistu Trakt.tv). Oznámení přijde, až se dá opravdu dívat.
+- **Hlídané** — kontrola nových dílů hlídaných seriálů (každých 6 hodin) a dostupnosti hlídaných titulů (jednou denně, i z watchlistu Trakt.tv). Oznámení přijde, až se dá opravdu dívat.
 - **Stav zdrojů** — senzor, který hlásí, který zdroj potřebuje zásah; hodí se na automatizaci.
 - **Synchronizace s Kodi** — zhlédnuté, rozkoukané, Můj seznam, historie hledání a Hlídané, doma přes klíč a kdekoli přes skupinu.
 - **Česky, slovensky i anglicky** podle jazyka Home Assistantu.
@@ -28,13 +28,19 @@ Integrace sdílí zdroje i logiku s [doplňkem Nokturno pro Kodi](https://github
 
 Nokturno je především přehrávač a správce **vlastního úložiště** — obsahu, který si sám nahraješ a zpřístupníš (např. přes WebDAV). Vyhledávače třetích stran (WebShare, Sosáč, HellSpy, Sledujteto, FastShare, Přehraj.to, CZtor, Luna) jsou jen volitelná doplňková služba — integrace sama žádný obsah nehostuje. Plný text se ukáže v prvním kroku přidání integrace (souhlas je povinný) a je na <https://nokturno.stream/terms>.
 
+## Pomoc
+
+1. **[Facebooková skupina Nokturno](https://www.facebook.com/groups/nokturno)** — první místo, kde se ptát. Odpovídáme tam my i ostatní uživatelé.
+2. [GitHub Issues](https://github.com/matata86/nokturno-ha/issues) — jen pro chyby v kódu integrace, ne pro dotazy k nastavení.
+
+Když něco nefunguje, napiš do skupiny, co se stalo, a přidej výpis z *Nastavení → Systém → Protokoly* (hledej `nokturno`).
+
 ## Odkazy
 
 - Repozitář: <https://github.com/matata86/nokturno-ha>
 - Nokturno pro Kodi: <https://github.com/matata86/plugin.video.nokturno>
 - Nokturno pro Stremio (i Nuvio): <https://github.com/matata86/nokturno-stremio>
 - Doplňky pro Home Assistant (Luna, Sosáč proxy): <https://github.com/matata86/ha-addons>
-- Kde se ptát: [facebooková skupina Nokturno](https://www.facebook.com/groups/nokturno)
 
 ---
 

@@ -7,7 +7,7 @@ Formulář má sedm sbalitelných sekcí, popsaných níž v tomto pořadí. Co 
 ## Přehrávání
 
 - **Výchozí přehrávače (Kodi)** — přehrávače (`media_player`), ze kterých karta nabízí výběr. Jde vybrat víc. Volání služby `nokturno.play` bez zadané entity spustí přehrávání na všech.
-- **Play s více přehrávači** — platí, jen když je vybraný víc než jeden přehrávač:
+- **Přehrávání při více přehrávačích** — platí, jen když je vybraný víc než jeden přehrávač:
   - *Zeptat se, kde přehrát* — po klepnutí na Přehrát se ukáže okno s výběrem přehrávače.
   - *Přehrát na prvním v seznamu* — pustí rovnou na prvním přehrávači; výběr vyvolá dlouhý stisk tlačítka Přehrát.
 - **Preferovaný jazyk zvuku** — `—` (bez preference) / CZ / SK / EN / HU. Streamy s tímto jazykem se řadí první; u češtiny se počítají i slovenské titulky a naopak.
@@ -25,7 +25,7 @@ Prázdné pole = zdroj se nepoužívá. Hesla zůstávají v Home Assistantu a o
 | **WebShare — e-mail**, **heslo (nebo uložený hash)** | Přihlášení k WebShare. Heslo může být obyčejné, nebo 40znakový salted hash. Konec předplatného integrace pozná sama a ukáže ho senzor Stav zdrojů. |
 | **Streamuj.tv — uživatel (pro Sosáč)**, **heslo** | Bez účtu Streamuj.tv Sosáč tituly najde, ale nepřehraje. |
 | **Sledujteto — e-mail**, **heslo** | Hledá se s každým účtem, přehrát jde jen s Premium. |
-| **FastShare — uživatel**, **heslo** | Hledá se i bez účtu, přehrání jde z kreditu nebo s neomezeným tarifem. Mimo Kodi (mobil, jiný přehrávač, stažení) jde soubor přes Home Assistant, protože potřebuje přihlášení. |
+| **FastShare / Sdilej.cz — uživatel**, **heslo** | Hledá se i bez účtu, přehrání jde z kreditu nebo s neomezeným tarifem. Mimo Kodi (mobil, jiný přehrávač, stažení) jde soubor přes Home Assistant, protože potřebuje přihlášení. |
 | **FastShare — účet z** | *FastShare.cz* nebo *Sdilej.cz*. Oba weby mají stejné soubory, účty jsou oddělené — vyber ten, kde máš účet a kredit. |
 | **Používat HellSpy** | HellSpy účet nepotřebuje. Když odmítne dotazy (HTTP 429), integrace ho 10 minut vynechá. HTTP 429 u HellSpy obvykle znamená, že odmítá celou síť (VPN, mobilní data). |
 | **Používat Přehraj.to** | Zapnuté ve výchozím stavu, funguje i bez účtu (první strana výsledků, překódovaný soubor v 1080p). |
@@ -77,7 +77,7 @@ Sdílení zhlédnutých titulů, rozkoukanosti, Mého seznamu, historie hledán�
 
 - **Klíč pro Kodi v domácí síti** — Kodi v domácí síti se připojí přímo k Home Assistantu. Klíč zadáš v Kodi v *Nastavení → Synchronizace* (středisko Home Assistant). Klíč dává přístup ke zhlédnutým titulům, patří jen tvým zařízením.
 - **Kód skupiny (pro Kodi mimo domácí síť)** — kód `NKT-XXXX-XXXX-XXXX-XXXX` z prvního Kodi (*Nastavení → Synchronizace → Založit skupinu*). Home Assistant se stane dalším členem skupiny a přebírá změny i od Kodi mimo domácí síť. Prázdné = do skupiny nevstupuje.
-- **Synchronizovat zhlédnuto a rozkoukanost**, **Synchronizovat Můj seznam**, **Synchronizovat historii hledání**, **Synchronizovat hlídané** — každý okruh jde vypnout zvlášť. Vypnutý se neodesílá ani nepřijímá. S hlídanými stačí kontrolu udělat na jednom zařízení.
+- **Synchronizovat zhlédnuto a rozkoukanost**, **Synchronizovat Můj seznam**, **Synchronizovat historii hledání**, **Synchronizovat Hlídané** — každý okruh jde vypnout zvlášť. Vypnutý se neodesílá ani nepřijímá. S hlídanými stačí kontrolu udělat na jednom zařízení.
 
 Data ve skupině jsou zašifrovaná klíčem odvozeným z kódu, server do nich nevidí. Podrobně ve [wiki doplňku pro Kodi → Synchronizace a přenos](https://github.com/matata86/plugin.video.nokturno/wiki/Synchronizace).
 
