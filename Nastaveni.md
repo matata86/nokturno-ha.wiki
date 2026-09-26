@@ -28,7 +28,7 @@ Prázdné pole = zdroj se nepoužívá. Hesla zůstávají v Home Assistantu a o
 | **Streamuj.tv – uživatel (pro Sosáč)**, **heslo** | Bez účtu Streamuj.tv Sosáč tituly najde, ale nepřehraje. |
 | **Sledujteto – e-mail**, **heslo** | Hledá se s každým účtem, přehrát jde jen s Premium. |
 | **FastShare / Sdilej.cz – uživatel**, **heslo** | Hledá se i bez účtu, přehrání jde z kreditu nebo s neomezeným tarifem. Mimo Kodi (mobil, jiný přehrávač, stažení) jde soubor přes Home Assistant, protože potřebuje přihlášení. |
-| **FastShare – účet z** | *FastShare.cz* nebo *Sdilej.cz*. Oba weby mají stejné soubory, účty jsou oddělené – vyber ten, kde máš účet a kredit. |
+| **FastShare – účet z** | *FastShare.cz* nebo *Sdilej.cz*. Oba weby mají stejné soubory, účty jsou oddělené – vyber ten, kde máš účet a kredit. Podrobně v nápovědě: [FastShare s účtem ze Sdilej.cz](https://matata86.github.io/nokturno-napoveda/cs/sdilej-cz). |
 | **Používat HellSpy** | HellSpy účet nepotřebuje. Když odmítne dotazy (HTTP 429), integrace ho 10 minut vynechá. HTTP 429 u HellSpy obvykle znamená, že odmítá celou síť (VPN, mobilní data). |
 | **Používat Přehraj.to** | Zapnuté ve výchozím stavu, funguje i bez účtu (první strana výsledků, překódovaný soubor v 1080p). |
 | **Přehraj.to – e-mail**, **heslo (nepovinné)** | S Premium přibude stránkování a původní soubor včetně 4K. Přehraj.to počítá každé přihlášení jako zařízení, proto se integrace přihlašuje jen jednou za pár hodin. |
@@ -46,7 +46,7 @@ Po zapnutí **Používat CZtor** se otevře krok se spárováním:
 2. V Home Assistantu dej **Odeslat**.
 3. Nepotvrzený PIN hlásí chybu (nejdřív ho potvrď na webu); vypršelý PIN je potřeba vyžádat znovu. Vypnutím přepínače se CZtor vypne a formulář se uloží bez spárování.
 
-Heslo k účtu integrace nikdy nevidí, uloží se jen přístupové tokeny. Jestli je účet spárovaný, ukáže senzor [Stav zdrojů](Sluzby-a-senzory#stav-zdrojů).
+Heslo k účtu integrace nikdy nevidí, uloží se jen přístupové tokeny. Jestli je účet spárovaný, ukáže senzor [Stav zdrojů](Sluzby-a-senzory#stav-zdrojů). Podrobně v nápovědě: [CZtor](https://matata86.github.io/nokturno-napoveda/cs/cztor).
 
 ## Vlastní úložiště
 
@@ -88,7 +88,7 @@ Data ve skupině jsou zašifrovaná klíčem odvozeným z kódu, server do nich 
 ## Ostatní
 
 - **TMDB – API klíč** (nepovinné) – vlastní klíč zdarma z themoviedb.org. S ním jsou názvy a popisy česky i bez Luny a má přednost i před ní. Návod na založení je ve [wiki doplňku pro Kodi](https://github.com/matata86/plugin.video.nokturno/wiki/Zdroje-a-ucty#tmdb-api).
-- **Trakt.tv – vlastní Client ID**, **Client Secret** (nepovinné) – nech prázdné, použije se aplikace Nokturna. Propojení pak spustíš službou `nokturno.trakt_auth`: kód přijde do oznámení a zadáš ho na `trakt.tv/activate`. Jde to i s free účtem.
+- **Trakt.tv – vlastní Client ID**, **Client Secret** (nepovinné) – nech prázdné, použije se aplikace Nokturna. Propojení pak spustíš službou `nokturno.trakt_auth`: kód přijde do oznámení a zadáš ho na `trakt.tv/activate`. Vlastní aplikaci na Traktu zakládat nemusíš, jde to i s free účtem. Podrobně v nápovědě: [Trakt.tv](https://matata86.github.io/nokturno-napoveda/cs/trakt).
 - **Posílat anonymní statistiky** – náhodné id, verze a přehrané tituly, bez účtů, adres a obsahu. Vypnuté posílá jen id a verzi.
 
 Pokračuj na [Používání](Pouzivani).

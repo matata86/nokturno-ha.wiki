@@ -62,9 +62,11 @@ U položky Hlídaných jde titul jedním klepnutím přesunout do Mého seznamu 
 
 S [synchronizací](#synchronizace-s-kodi) se Hlídané sdílí s Kodi: kontrolu stačí udělat na jednom zařízení a Home Assistant ohlásí i díl, který našlo Kodi.
 
+Podrobně v nápovědě: [Hlídané](https://matata86.github.io/nokturno-napoveda/cs/hlidane).
+
 ## Stahování a odkazy do mobilu
 
-**Stáhnout** u streamu stáhne soubor i s titulky do [složky pro stahování](Nastaveni#stahování-a-odkazy). Hotový soubor je v záložce **Stažené** i v Media Browseru Home Assistantu. **Poslat do mobilu** pošle odkaz přes službu oznámení; mimo domácí síť funguje díky nastavené adrese mimo domácí síť.
+**Stáhnout** u streamu stáhne soubor i s titulky do [složky pro stahování](Nastaveni#stahování-a-odkazy). Když titulky zrovna nejdou stáhnout, přehrání ani stažení to nezastaví – video se pustí nebo stáhne bez nich. Hotový soubor je v záložce **Stažené** i v Media Browseru Home Assistantu. **Poslat do mobilu** pošle odkaz přes službu oznámení; mimo domácí síť funguje díky nastavené adrese mimo domácí síť.
 
 ## Synchronizace s Kodi
 
